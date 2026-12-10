@@ -1,0 +1,29 @@
+digraph G {
+  rankdir=LR; nodesep=0.5; ranksep=0.6;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#eef4fb", color="#1f5fa8"];
+  edge [fontname="Helvetica", fontsize=10];
+  labelloc=t; fontname="Helvetica"; fontsize=15;
+  label="Esquema del gripper neumático por vacío (venturi) – EPSON T3-401S";
+
+  subgraph cluster_neu { label="Circuito neumático"; style="rounded,dashed"; color="#7f8c8d"; fontsize=12;
+    comp [label="Compresor\n(red de aire LabSIR)"];
+    uma  [label="UMA\nfiltro + regulador\n(+ manómetro)"];
+    reg  [label="Válvula reguladora\n(caudal / presión\nde alimentación)"];
+    v32  [label="Electroválvula 3/2\nmonoestable\n(bobina 24 VDC)", fillcolor="#fdebd0", color="#d35400"];
+    ven  [label="Generador de vacío\nventuri (eyector)", fillcolor="#e8f8f5", color="#27ae60"];
+    esc  [label="Escape\n(silenciador)", shape=ellipse, fillcolor="#f2f3f4", color="#7f8c8d"];
+    vent [label="Ventosa de fuelle Ø46 mm\n(GripperEA_RC7)", fillcolor="#f4ecf7", color="#8e44ad"];
+    huevo [label="Huevo", shape=egg, fillcolor="#f7f1dc", color="#a39f88"];
+    comp -> uma -> reg -> v32 [label=" P"];
+    v32 -> ven [label=" A (salida 2)", color="#d35400"];
+    ven -> esc [label=" aire de escape"];
+    ven -> vent [label=" puerto de vacío", color="#8e44ad", style=bold];
+    vent -> huevo [label=" succión", style=dashed, color="#8e44ad"];
+  }
+  subgraph cluster_ele { label="Control (E/S digitales del robot)"; style="rounded,dashed"; color="#7f8c8d"; fontsize=12;
+    rc  [label="EPSON RC+ 7.5.2\nMain.prg\nOn DO_09 / Off DO_09"];
+    ctl [label="Controlador integrado T3\nI/O estándar\nsalida bit 9 = DO_09"];
+    rc -> ctl [label=" USB"];
+  }
+  ctl -> v32 [label=" 24 VDC a la bobina", color="#c0392b", style=bold];
+}

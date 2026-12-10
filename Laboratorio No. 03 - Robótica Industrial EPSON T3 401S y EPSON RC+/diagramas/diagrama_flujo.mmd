@@ -1,0 +1,30 @@
+flowchart TD
+    A([Inicio: Function main]) --> B["Motor On · Power High · Tool 1<br/>Speed 100 · Accel 100, 100"]
+    B --> C["Off DO_09<br/>(venturi sin succión)"]
+    C --> D["Pallet 1, Origin, PointX, PointY, 6, 5<br/>(30 posiciones numeradas 1…30)"]
+    D --> E["Estado inicial:<br/>Huevo 1 (CAD_3) en la posición 1<br/>Huevo 2 (CAD_2) en la posición 30"]
+    E --> F["k = 1"]
+    F --> G["Leer la llamada k de la secuencia:<br/>MoverHuevo(huevo, salida, destino)<br/>k impar → huevo 1 · k par → huevo 2"]
+    G --> S1
+
+    subgraph MH["Function MoverHuevo(huevo, salida, destino)"]
+        S1["Print huevo, salida, destino"] --> S2["Jump Pallet(1, salida)<br/>(sube, traslada y baja)"]
+        S2 --> S3["On DO_09<br/>(3/2 alimenta el venturi → succión)"]
+        S3 --> S4{"¿huevo = 1?"}
+        S4 -- Sí --> S5["SimSet Junior.Pick, CAD_3, 1"]
+        S4 -- No --> S6["SimSet Junior.Pick, CAD_2, 1"]
+        S5 --> S7["Wait 1"]
+        S6 --> S7
+        S7 --> S8["Jump Pallet(1, destino)<br/>(salto de caballo)"]
+        S8 --> S9["Off DO_09<br/>(se corta la succión → suelta el huevo)"]
+        S9 --> S10{"¿huevo = 1?"}
+        S10 -- Sí --> S11["SimSet Junior.Place, CAD_3"]
+        S10 -- No --> S12["SimSet Junior.Place, CAD_2"]
+        S11 --> S13["Wait 1"]
+        S12 --> S13
+    end
+
+    S13 --> H{"¿k < 28?"}
+    H -- Sí --> I["k = k + 1"] --> G
+    H -- No --> J["Home"]
+    J --> K(["Fin: 28 movimientos, 30 posiciones ocupadas"])
