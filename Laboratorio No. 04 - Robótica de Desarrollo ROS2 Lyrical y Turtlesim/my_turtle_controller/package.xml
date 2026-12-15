@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>my_turtle_controller</name>
+  <version>1.0.0</version>
+  <description>Laboratorio 04 Robotica 2026-II: control por teclado de turtlesim, figuras, letras y sistema lider-seguidor en ROS 2 Lyrical Luth.</description>
+  <maintainer email="juandiegoruizt@gmail.com">Juan Diego Ruiz Trejo</maintainer>
+  <author>Juan Diego Ruiz Trejo</author>
+  <author>Carlos Guzman Sandoval</author>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>turtlesim</exec_depend>
+  <exec_depend>turtlesim_msgs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

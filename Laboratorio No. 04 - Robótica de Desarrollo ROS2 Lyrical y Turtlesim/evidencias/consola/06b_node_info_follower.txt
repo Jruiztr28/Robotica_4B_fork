@@ -1,0 +1,24 @@
+$ ros2 node info /turtle_follower
+/turtle_follower
+  Subscribers:
+    /turtle1/pose: turtlesim_msgs/msg/Pose
+    /turtle2/pose: turtlesim_msgs/msg/Pose
+  Publishers:
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+    /turtle2/cmd_vel: geometry_msgs/msg/Twist
+  Service Servers:
+    /turtle_follower/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /turtle_follower/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /turtle_follower/get_parameters: rcl_interfaces/srv/GetParameters
+    /turtle_follower/get_type_description: type_description_interfaces/srv/GetTypeDescription
+    /turtle_follower/list_parameters: rcl_interfaces/srv/ListParameters
+    /turtle_follower/set_parameters: rcl_interfaces/srv/SetParameters
+    /turtle_follower/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+    /spawn: turtlesim_msgs/srv/Spawn
+    /turtle2/set_pen: turtlesim_msgs/srv/SetPen
+  Action Servers:
+
+  Action Clients:
+
