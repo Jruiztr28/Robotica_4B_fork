@@ -12,7 +12,7 @@
 <h2>Robótica de Desarrollo: Intro a ROS 2 Lyrical Luth con Turtlesim</h2>
 
 <h4>Juan Diego Ruiz Trejo<br>
-    Carlos Guzmán Sandoval</h4>
+    Carlos Daniel Guzmán Sandoval</h4>
 
 <p>
   <img alt="Ubuntu 26.04 LTS" src="https://img.shields.io/badge/Ubuntu-26.04%20LTS-E95420?logo=ubuntu&logoColor=white">
@@ -630,7 +630,13 @@ Las capturas se tomaron en Ubuntu 26.04 LTS (WSL2) con ROS 2 Lyrical Luth, ejecu
 
 ## 12. Video explicativo
 
-Enlace al video (máximo 10 minutos): **[Video del Laboratorio 4 en Google Drive](https://drive.google.com/file/d/1uM5DMl1i1TfJ_xY4BDDmAcFp-9vMbu0O/view)**
+- **Video (máximo 10 minutos):** [Lab4_JuanRuiz-CarlosGuzman.mp4](https://drive.google.com/file/d/1uM5DMl1i1TfJ_xY4BDDmAcFp-9vMbu0O/view)
+- **Carpeta de entrega (video + título y descripción):** [Google Drive](https://drive.google.com/drive/folders/17C5Vl1d1RAKGvKmcfVlqnHS9b0FUXAfW?usp=sharing)
+- **Título y descripción:** [`video/Titulo y Descripcion.txt`](video/Titulo%20y%20Descripcion.txt)
+
+**Título:** Control de Turtlesim con ROS 2 Lyrical Luth
+
+**Descripción:** En este video se presenta el desarrollo de un sistema de control para el simulador Turtlesim mediante ROS 2 Lyrical Luth y Python. Se explica el control manual de la tortuga con el teclado, la ejecución de trayectorias automáticas para dibujar figuras geométricas y las letras correspondientes a las iniciales de los integrantes. También se presenta un sistema líder-seguidor en el que una segunda tortuga sigue a la principal. Además, se describe la arquitectura de comunicación de ROS 2 utilizada en el proyecto, incluyendo nodos, tópicos y servicios, y se muestra la verificación de su funcionamiento mediante herramientas de inspección.
 
 Estructura: introducción oficial de LabSIR, presentación del equipo y aportes, análisis y explicación del código, demostración de cada función, arquitectura ROS 2 (nodos, tópicos y servicios) y conclusiones.
 
