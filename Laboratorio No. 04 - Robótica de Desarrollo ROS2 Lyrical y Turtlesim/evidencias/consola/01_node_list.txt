@@ -1,0 +1,4 @@
+$ ros2 node list
+/turtle_controller
+/turtle_follower
+/turtlesim

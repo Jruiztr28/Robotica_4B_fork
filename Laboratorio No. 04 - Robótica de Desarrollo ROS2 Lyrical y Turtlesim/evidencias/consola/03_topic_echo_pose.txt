@@ -1,0 +1,38 @@
+$ ros2 topic echo /turtle1/pose
+x: 1.7243891954421997
+y: 8.25700569152832
+theta: -0.6430914402008057
+linear_velocity: 0.0
+angular_velocity: 1.3588308095932007
+---
+x: 1.7243891954421997
+y: 8.25700569152832
+theta: -0.6230894327163696
+linear_velocity: 0.0
+angular_velocity: 1.250124454498291
+---
+x: 1.7243891954421997
+y: 8.25700569152832
+theta: -0.6046875715255737
+linear_velocity: 0.0
+angular_velocity: 1.1501144170761108
+---
+x: 1.7243891954421997
+y: 8.25700569152832
+theta: -0.5862857699394226
+linear_velocity: 0.0
+angular_velocity: 1.1501144170761108
+---
+x: 1.7243891954421997
+y: 8.25700569152832
+theta: -0.5693560838699341
+linear_velocity: 0.0
+angular_velocity: 1.0581051111221313
+---
+x: 1.7243891954421997
+y: 8.25700569152832
+theta: -0.5552529096603394
+linear_velocity: 0.0
+angular_velocity: 0.8814476728439331
+---
+... (salida recortada, el topico publica ~62 mensajes por segundo)
