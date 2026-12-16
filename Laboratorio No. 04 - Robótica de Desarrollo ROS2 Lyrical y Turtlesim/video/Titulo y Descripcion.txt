@@ -1,0 +1,12 @@
+Título: Control de Turtlesim con ROS 2 Lyrical Luth
+
+Descripción:
+En este video se presenta el desarrollo de un sistema de control para el simulador Turtlesim mediante ROS 2 Lyrical Luth y Python.
+
+Se explica el control manual de la tortuga con el teclado, la ejecución de trayectorias automáticas para dibujar figuras geométricas y las letras correspondientes a las iniciales de los integrantes. También se presenta un sistema líder-seguidor en el que una segunda tortuga sigue a la principal.
+
+Además, se describe la arquitectura de comunicación de ROS 2 utilizada en el proyecto, incluyendo nodos, tópicos y servicios, y se muestra la verificación de su funcionamiento mediante herramientas de inspección.
+
+Integrantes:
+- Juan Diego Ruiz Trejo
+- Carlos Daniel Guzmán Sandoval

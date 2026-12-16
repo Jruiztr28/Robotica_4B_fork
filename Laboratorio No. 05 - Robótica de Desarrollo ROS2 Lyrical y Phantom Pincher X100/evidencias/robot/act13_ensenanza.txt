@@ -1,0 +1,52 @@
+[lab5_ensenanza] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+== Enseñanza: mover a cada pose y guardarla ==
+  Pose 1 "reposo" = [0.0, 0.0, 0.0, 0.0, 0.0]
+  Pose 2 "mirar_izquierda" = [60.0, -10.0, 110.0, 10.0, -57.6]
+  Pose 3 "recoger_izq" = [60.0, 5.0, 110.0, 40.0, -27.6]
+  Pose 4 "cerrar_pinza" = [60.0, 5.0, 110.0, 40.0, -77.6]
+  aviso: Codo no llegó (error 2.3°)
+  Pose 5 "levantar" = [30.0, -15.0, 100.0, -10.0, -77.6]
+  Pose 6 "mirar_derecha" = [-50.0, 0.0, 115.0, 20.0, -77.6]
+  Pose 7 "soltar_der" = [-50.0, 5.0, 110.0, 40.0, -27.6]
+  Pose 8 "saludo" = [0.0, -30.0, 50.0, -20.0, -32.6]
+  8 poses guardadas en /home/juan/px100_lab5_resultados/resultados/robot/act13_ensenanza/poses_demo.yaml
+# | nombre          | Base  | Hombro | Codo  | Muñeca | Pinza
+--+-----------------+-------+--------+-------+--------+------
+1 | reposo          | 0.0   | 0.0    | 0.0   | 0.0    | 0.0  
+2 | mirar_izquierda | 60.0  | -10.0  | 110.0 | 10.0   | -57.6
+3 | recoger_izq     | 60.0  | 5.0    | 110.0 | 40.0   | -27.6
+4 | cerrar_pinza    | 60.0  | 5.0    | 110.0 | 40.0   | -77.6
+5 | levantar        | 30.0  | -15.0  | 100.0 | -10.0  | -77.6
+6 | mirar_derecha   | -50.0 | 0.0    | 115.0 | 20.0   | -77.6
+7 | soltar_der      | -50.0 | 5.0    | 110.0 | 40.0   | -27.6
+8 | saludo          | 0.0   | -30.0  | 50.0  | -20.0  | -32.6
+  transición = 2.5 s, pausa = 0.4 s
+
+== Reproducción con transición de 2.5 s ==
+  Reproduciendo 8 poses (transición 2.5 s, 23.2 s). Espacio o x para detener.
+    -> 1. reposo
+    -> 2. mirar_izquierda
+    -> 3. recoger_izq
+    -> 4. cerrar_pinza
+    -> 5. levantar
+    -> 6. mirar_derecha
+    -> 7. soltar_der
+    -> 8. saludo
+
+== Reproducción con transición de 2.0 s ==
+  Reproduciendo 8 poses (transición 2 s, 19.2 s). Espacio o x para detener.
+    -> 1. reposo
+    -> 2. mirar_izquierda
+    -> 3. recoger_izq
+    -> 4. cerrar_pinza
+    -> 5. levantar
+    -> 6. mirar_derecha
+    -> 7. soltar_der
+    -> 8. saludo
+
+== Reproducción detenida a los 5 s ==
+  Reproduciendo 8 poses (transición 2.5 s, 23.2 s). Espacio o x para detener.
+    -> 1. reposo
+    -> 2. mirar_izquierda
+  Reproducción DETENIDA en [58.1, -9.7, 106.5, 9.7, -55.8]
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act13_ensenanza

@@ -1,0 +1,4 @@
+# Generado por la Actividad 5 (2026-12-16 10:05), modo robot.
+# Signos corregidos el 16/12: hombro, codo y muñeca estaban invertidos respecto a RViz.
+# q_enviado = q_deseado + offsets_cero (grados).
+offsets_cero: [0.381, 0.098, 0.466, 0.176, 0.411]

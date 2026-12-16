@@ -1,0 +1,14 @@
+# Generado por la Actividad 6 (2026-12-16 12:21), robot real, con los signos corregidos.
+# Los programas rechazan cualquier valor fuera de limites_seguros (grados).
+# Pinza: la biela tiene dos lados de cierre. Todos los programas usan el lado negativo
+# (-100° cerrada, -15° abierta; Actividades 2 y 3), así que el límite inferior se deja en -100°
+# sin margen para poder agarrar. El superior es el tope medido al otro lado (140°) menos el margen.
+limites_seguros:
+  inferior: [-140.0, -70.0, -110.0, -90.0, -100.0]
+  superior: [140.0, 30.0, 140.0, 100.0, 130.0]
+medicion:
+- {articulacion: Base, extremo_inf: -150.0, extremo_sup: 150.0, margen: 10.0, inferior: -140.0, superior: 140.0}
+- {articulacion: Hombro, extremo_inf: -80.0, extremo_sup: 40.0, margen: 10.0, inferior: -70.0, superior: 30.0}
+- {articulacion: Codo, extremo_inf: -120.0, extremo_sup: 150.0, margen: 10.0, inferior: -110.0, superior: 140.0}
+- {articulacion: Muñeca, extremo_inf: -100.0, extremo_sup: 110.0, margen: 10.0, inferior: -90.0, superior: 100.0}
+- {articulacion: Pinza, extremo_inf: -100.0, extremo_sup: 140.0, margen: 10.0, inferior: -100.0, superior: 130.0}

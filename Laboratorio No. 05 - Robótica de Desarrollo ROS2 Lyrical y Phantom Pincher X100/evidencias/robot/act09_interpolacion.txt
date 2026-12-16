@@ -1,0 +1,11 @@
+[lab5_interpolacion] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+  lineal: A -> B en 4.0 s
+  cubica: A -> B en 4.0 s
+  quintica: A -> B en 4.0 s
+
+Método   | Vel. máx Base [°/s] | Acel. máx Base [°/s²] | Error máx. seguimiento Base [°]
+---------+---------------------+-----------------------+--------------------------------
+lineal   | 37.5                | impulso               | 26.66                          
+cubica   | 56.2                | 56.2                  | 39.95                          
+quintica | 70.3                | 54.1                  | 50.43                          
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act09_interpolacion

@@ -1,0 +1,86 @@
+[lab5_cinematica_inversa] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+
+[1] al frente, pinza horizontal: x=180 y=0 z=200 mm, θ=0°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |     0.0 |   107.7 |  -112.9 |    95.1 |  182.7 | no     | Hombro = 107.7° fuera de [-70.0, 30.0]°; Codo = -112.9° fuer
+frente | arriba |     0.0 |    -5.1 |   112.9 |   -17.7 |  114.4 | sí     |                                                             
+atras  | arriba |  -180.0 |     5.1 |  -112.9 |    17.7 |  213.3 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Codo = -112.9° fue
+atras  | abajo  |  -180.0 |  -107.7 |   112.9 |   -95.1 |  256.5 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Hombro = -107.7° f
+  Solución elegida: base frente, codo arriba (Δq = 114.4°)
+  TCP medido: (181.5, 0.9, 192.2) mm | error 8.0 mm
+
+[2] izquierda, pinza a 45°: x=150 y=90 z=120 mm, θ=45°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |    31.0 |   117.3 |  -107.4 |   125.2 |  291.3 | no     | Hombro = 117.3° fuera de [-70.0, 30.0]°; Muñeca = 125.2° fue
+frente | arriba |    31.0 |     9.8 |   107.4 |    17.7 |   49.7 | sí     |                                                             
+atras  | arriba |  -149.0 |    -9.8 |  -107.4 |   -17.7 |  266.0 | no     | Base = -149.0° fuera de [-140.0, 140.0]°                    
+atras  | abajo  |  -149.0 |  -117.3 |   107.4 |  -125.2 |  215.3 | no     | Base = -149.0° fuera de [-140.0, 140.0]°; Hombro = -117.3° f
+  Solución elegida: base frente, codo arriba (Δq = 49.7°)
+  TCP medido: (149.3, 83.9, 113.2) mm | error 9.2 mm
+
+[3] derecha, cerca de la mesa: x=130 y=-100 z=60 mm, θ=60°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |   -37.6 |   140.7 |  -110.9 |   120.2 |  282.9 | no     | Hombro = 140.7° fuera de [-70.0, 30.0]°; Codo = -110.9° fuer
+frente | arriba |   -37.6 |    29.8 |   110.9 |     9.3 |   72.0 | sí     |                                                             
+atras  | arriba |   142.4 |   -29.8 |  -110.9 |    -9.3 |  249.8 | no     | Base = 142.4° fuera de [-140.0, 140.0]°; Codo = -110.9° fuer
+atras  | abajo  |   142.4 |  -140.7 |   110.9 |  -120.2 |  232.7 | no     | Base = 142.4° fuera de [-140.0, 140.0]°; Hombro = -140.7° fu
+  Solución elegida: base frente, codo arriba (Δq = 72.0°)
+  TCP medido: (127.7, -97.1, 55.6) mm | error 5.8 mm
+
+[4] lateral, base a 90°: x=0 y=150 z=200 mm, θ=20°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |    90.0 |    87.3 |  -108.9 |   131.6 |  287.9 | no     | Hombro = 87.3° fuera de [-70.0, 30.0]°; Muñeca = 131.6° fuer
+frente | arriba |    90.0 |   -21.6 |   108.9 |    22.7 |  138.2 | sí     |                                                             
+atras  | arriba |   -90.0 |    21.6 |  -108.9 |   -22.7 |  228.4 | sí     |                                                             
+atras  | abajo  |   -90.0 |   -87.3 |   108.9 |  -131.6 |  190.5 | no     | Hombro = -87.3° fuera de [-70.0, 30.0]°; Muñeca = -131.6° fu
+  Solución elegida: base frente, codo arriba (Δq = 138.2°)
+  TCP medido: (-7.0, 150.7, 191.1) mm | error 11.3 mm
+
+[5] pinza vertical hacia la mesa: x=130 y=30 z=80 mm, θ=90°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |    13.0 |   121.3 |   -97.5 |   156.1 |  294.5 | no     | Hombro = 121.3° fuera de [-70.0, 30.0]°; Muñeca = 156.1° fue
+frente | arriba |    13.0 |    23.9 |    97.5 |    58.7 |   97.1 | sí     |                                                             
+atras  | arriba |  -167.0 |   -23.9 |   -97.5 |   -58.7 |  339.5 | no     | Base = -167.0° fuera de [-140.0, 140.0]°                    
+atras  | abajo  |  -167.0 |  -121.3 |    97.5 |  -156.1 |  328.8 | no     | Base = -167.0° fuera de [-140.0, 140.0]°; Hombro = -121.3° f
+  Solución elegida: base frente, codo arriba (Δq = 97.1°)
+  TCP medido: (127.1, 29.8, 76.6) mm | error 4.5 mm
+
+[6] alto, pinza apuntando arriba: x=80 y=0 z=340 mm, θ=-45°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |     0.0 |    50.9 |   -88.6 |    82.7 |  190.0 | no     | Hombro = 50.9° fuera de [-70.0, 30.0]°                      
+frente | arriba |     0.0 |   -37.7 |    88.6 |    -5.9 |   90.6 | sí     |                                                             
+atras  | arriba |  -180.0 |    37.7 |   -88.6 |     5.9 |  273.6 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Hombro = 37.7° fue
+atras  | abajo  |  -180.0 |   -50.9 |    88.6 |   -82.7 |  250.8 | no     | Base = -180.0° fuera de [-140.0, 140.0]°                    
+  Solución elegida: base frente, codo arriba (Δq = 90.6°)
+  aviso: Codo no llegó (error 2.0°)
+  TCP medido: (87.8, -0.0, 333.0) mm | error 10.5 mm
+
+[7] codo arriba y codo abajo válidos: x=100 y=0 z=350 mm, θ=-15°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                  
+-------+--------+---------+---------+---------+---------+--------+--------+-----------------------------------------
+frente | abajo  |     0.0 |    22.7 |   -37.2 |    89.5 |  169.0 | sí     |                                         
+frente | arriba |     0.0 |   -14.5 |    37.2 |    52.3 |   81.0 | sí     |                                         
+atras  | arriba |  -180.0 |    14.5 |   -37.2 |   -52.3 |  230.4 | no     | Base = -180.0° fuera de [-140.0, 140.0]°
+atras  | abajo  |  -180.0 |   -22.7 |    37.2 |   -89.5 |  205.5 | no     | Base = -180.0° fuera de [-140.0, 140.0]°
+  Solución elegida: base frente, codo arriba (Δq = 81.0°)
+  TCP medido: (104.6, -0.0, 346.0) mm | error 6.1 mm
+
+[8] fuera del alcance (no alcanzable): x=380 y=0 z=100 mm, θ=0°
+  NO ALCANZABLE: el centro de la muñeca queda fuera del anillo de alcance (alcance máximo del TCP 300 mm; r = 380 mm).
+
+[9] detrás del robot: x=-170 y=0 z=120 mm, θ=0°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |  -180.0 |   162.0 |  -134.6 |    62.6 |  305.2 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Hombro = 162.0° fu
+frente | arriba |  -180.0 |    27.4 |   134.6 |   -72.0 |  243.1 | no     | Base = -180.0° fuera de [-140.0, 140.0]°                    
+atras  | arriba |     0.0 |   -27.4 |  -134.6 |    72.0 |  173.4 | no     | Codo = -134.6° fuera de [-110.0, 140.0]°                    
+atras  | abajo  |     0.0 |  -162.0 |   134.6 |   -62.6 |  210.8 | no     | Hombro = -162.0° fuera de [-70.0, 30.0]°; el codo queda a z 
+  ALCANZABLE GEOMÉTRICAMENTE, pero todas las soluciones violan límites.
+
+Tabla en /home/juan/px100_lab5_resultados/resultados/robot/act12_cinematica_inversa/tabla.md (modo robot)

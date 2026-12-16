@@ -1,0 +1,68 @@
+# =====================================================================
+# Laboratorio 5 - PhantomX Pincher X100 (ROS 2 Lyrical)
+# Robot: PhantomX Pincher del KIT (labsir-un), con pinza. Medidas de la Actividad 3.
+# Todos los ángulos en GRADOS, en la convención del controlador, /joint_states y RViz:
+#   q = 0  -> brazo RECTO hacia arriba (todos los servos en 512).
+#   hombro/codo/muñeca positivos -> el eslabón se inclina hacia adelante (+x).
+#   pinza: -100 = cerrada (13 mm entre dedos), -15.2 = apertura máxima (35 mm);
+#          pasado -15.2 el mecanismo vuelve a cerrar (no se tranca).
+#   base positiva -> giro antihorario visto desde arriba.
+# Los archivos limites.yaml y calibracion.yaml (generados por las
+# actividades 6 y 5) reemplazan los valores correspondientes de este archivo.
+# =====================================================================
+
+robot:
+  joint_names: [waist, shoulder, elbow, wrist, gripper]
+  nombres: [Base, Hombro, Codo, Muñeca, Pinza]
+
+  # Geometría en metros, medida en el robot (Actividad 3).
+  # z = 0 es la superficie de la placa del KIT, debajo del eje de la base.
+  geometria:
+    d1: 0.1267    # placa -> eje del hombro (pedestal 47.2 + 79.5)
+    L2: 0.1060    # hombro -> codo
+    Lm: 0.0       # el codo queda exactamente sobre el hombro (brazo recto)
+    L3: 0.1060    # codo -> muñeca
+    L4: 0.0885    # muñeca -> TCP (centro de los dedos; la punta está a 110 mm)
+    codo_cero: 1.5707963   # rad; q = 0 es el brazo recto
+
+  home: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+  # Límites mecánicos del servo alrededor del centro (AX-12A: ±150°).
+  limites_fisicos:
+    inferior: [-150.0, -150.0, -150.0, -150.0, -150.0]
+    superior: [ 150.0,  150.0,  150.0,  150.0,  150.0]
+
+  # Límites seguros PROVISIONALES. La Actividad 6 los mide en el robot real
+  # y los guarda en config/limites.yaml, que tiene prioridad.
+  limites_seguros:
+    inferior: [-140.0, -95.0, -120.0, -95.0, -100.0]
+    superior: [ 140.0,  95.0,  120.0,  95.0,   60.0]
+
+  # Corrección de cero (Actividad 5): q_enviado = q_deseado + offset.
+  offsets_cero: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+  # Revisión geométrica: ningún punto del brazo por debajo de estas alturas.
+  z_min_tcp: 0.005          # m sobre la placa del KIT
+  z_min_articulaciones: 0.065   # codo y muñeca por encima de las canecas (58 mm)
+  radio_base: 0.065         # m, cilindro del pedestal y la base que el TCP no puede invadir
+  altura_base: 0.110
+
+ejecucion:
+  frecuencia_hz: 30.0       # tasa de envío de /pincher/command
+  velocidad_max: 60.0       # °/s, para calcular la duración de los movimientos
+  velocidad_limite: 120.0   # °/s, se rechaza cualquier trayectoria más rápida
+  duracion_min: 1.0         # s
+  tolerancia_llegada: 2.0   # °
+  tiempo_espera_llegada: 4.0  # s
+  # Valor de /pincher/profile_velocity que se envía al iniciar.
+  # AX-12A: 0.111 rpm por unidad (200 ~ 133 °/s). XL430: 0.229 rpm (100 ~ 137 °/s).
+  velocidad_servo: {ax12a: 200, xl430: 100}
+
+# Modelo del servo para el modo --offline (solo para probar sin ROS ni robot).
+simulacion:
+  velocidad_servo: 133.0    # °/s
+  constante_tiempo: 0.06    # s, retardo de primer orden
+  resolucion: 0.293         # ° por unidad (AX-12A)
+  ruido: 0.15               # ° desviación estándar
+  sesgo_cero: [0.9, -1.4, 1.1, -0.6, 0.5]   # ° error de montaje sintético
+  semilla: 7

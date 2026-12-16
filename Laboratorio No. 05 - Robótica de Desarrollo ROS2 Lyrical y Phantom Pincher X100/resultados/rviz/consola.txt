@@ -1,0 +1,409 @@
+$ ros2 run px100_lab5 articular --demo
+[lab5_articular] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+
+== Base ==
+  -> Base a 45.0°
+  -> Base a -45.0°
+  -> Base a 90.0°
+  -> regreso a la posición de referencia
+
+== Hombro ==
+  -> Hombro a 30.0°
+  -> Hombro a -30.0°
+  -> Hombro a 15.0°
+  -> regreso a la posición de referencia
+
+== Codo ==
+  -> Codo a 45.0°
+  -> Codo a -45.0°
+  -> Codo a 30.0°
+  -> regreso a la posición de referencia
+
+== Muñeca ==
+  -> Muñeca a 60.0°
+  -> Muñeca a -60.0°
+  -> Muñeca a 30.0°
+  -> regreso a la posición de referencia
+
+== Pinza ==
+  -> Pinza a 30.0°
+  -> Pinza a -30.0°
+  -> Pinza a 15.0°
+  -> regreso a la posición de referencia
+
+Registro y gráfica en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act04_individual
+
+$ ros2 run px100_lab5 movimientos simultaneo
+[lab5_movimientos] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+  Configuración 1: [0.0, 0.0, 0.0, 0.0, 0.0]
+    TCP = (251.5, -0.0, 190.5) mm
+  Configuración 2: [25.0, 25.0, 20.0, -20.0, 0.0]
+    TCP = (227.0, 105.9, 46.0) mm
+  Configuración 3: [-35.0, 35.0, -30.0, 30.0, 0.0]
+    TCP = (230.9, -161.7, 77.1) mm
+  Configuración 4: [85.0, -20.0, 55.0, 25.0, 0.0]
+    TCP = (12.0, 136.8, 34.1) mm
+  Configuración 5: [80.0, -35.0, 55.0, -45.0, 0.0]
+    TCP = (29.6, 168.0, 206.0) mm
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act07_simultaneo
+
+$ ros2 run px100_lab5 movimientos comparar --config 2
+[lab5_movimientos] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+  simultáneo: HOME -> configuración 2 (1.00 s planificados)
+  secuencial: HOME -> configuración 2 (4.00 s planificados)
+
+Modo       | Tiempo [s] | Recorrido TCP [mm] | Distancia directa [mm] | Jerk RMS [°/s³]
+-----------+------------+--------------------+------------------------+----------------
+simultáneo | 1.03       | 185                | 180                    | 478            
+secuencial | 4.03       | 345                | 180                    | 248            
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act08_secuencial
+
+$ ros2 run px100_lab5 interpolacion
+[lab5_interpolacion] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+  lineal: A -> B en 4.0 s
+  cubica: A -> B en 4.0 s
+  quintica: A -> B en 4.0 s
+
+Método   | Vel. máx Base [°/s] | Acel. máx Base [°/s²] | Error máx. seguimiento Base [°]
+---------+---------------------+-----------------------+--------------------------------
+lineal   | 37.5                | impulso               | 2.63                           
+cubica   | 56.2                | 56.2                  | 3.84                           
+quintica | 70.3                | 54.1                  | 4.69                           
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act09_interpolacion
+
+$ ros2 run px100_lab5 sinusoidal
+[lab5_sinusoidal] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+  Codo: q0 = 20°, A = 10°, f = 0.2 Hz (15.0 s)
+  Codo: q0 = 20°, A = 10°, f = 0.5 Hz (6.0 s)
+  Codo: q0 = 20°, A = 25°, f = 0.2 Hz (15.0 s)
+  Codo: q0 = 20°, A = 25°, f = 0.5 Hz (6.0 s)
+
+A [°] | f [Hz] | Vel. pico [°/s] | Error máx. [°] | RMSE [°] | Retardo [ms]
+------+--------+-----------------+----------------+----------+-------------
+10    | 0.2    | 12.6            | 0.94           | 0.43     | 33          
+10    | 0.5    | 31.4            | 2.09           | 0.91     | 33          
+25    | 0.2    | 31.4            | 2.21           | 0.91     | 33          
+25    | 0.5    | 78.5            | 5.34           | 2.61     | 33          
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act10_sinusoidal
+
+$ ros2 run px100_lab5 calibracion --verificar --no-guardar
+[lab5_calibracion] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+
+== Barrido sin corrección (lectura cruda del servo) ==
+  Base    deseada  -60.00°  medida  -60.12°  e = +0.12°
+  Base    deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Base    deseada    0.00°  medida    0.00°  e = +0.00°
+  Base    deseada   30.00°  medida   29.91°  e = +0.09°
+  Base    deseada   60.00°  medida   60.12°  e = -0.12°
+  Hombro  deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Hombro  deseada  -15.00°  medida  -14.96°  e = -0.04°
+  Hombro  deseada    0.00°  medida    0.00°  e = +0.00°
+  Hombro  deseada   15.00°  medida   14.96°  e = +0.04°
+  Hombro  deseada   30.00°  medida   29.91°  e = +0.09°
+  Codo    deseada  -40.00°  medida  -39.88°  e = -0.12°
+  Codo    deseada  -20.00°  medida  -19.94°  e = -0.06°
+  Codo    deseada    0.00°  medida    0.00°  e = +0.00°
+  Codo    deseada   20.00°  medida   19.94°  e = +0.06°
+  Codo    deseada   40.00°  medida   39.88°  e = +0.12°
+  Muñeca  deseada  -60.00°  medida  -60.12°  e = +0.12°
+  Muñeca  deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Muñeca  deseada    0.00°  medida    0.00°  e = +0.00°
+  Muñeca  deseada   30.00°  medida   29.91°  e = +0.09°
+  Muñeca  deseada   60.00°  medida   60.12°  e = -0.12°
+  Pinza   deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Pinza   deseada  -15.00°  medida  -14.96°  e = -0.04°
+  Pinza   deseada    0.00°  medida    0.00°  e = +0.00°
+  Pinza   deseada   15.00°  medida   14.96°  e = +0.04°
+  Pinza   deseada   30.00°  medida   29.91°  e = +0.09°
+
+articulación | error máx [°] | error prom |e| [°] | desplazamiento de cero [°]
+-------------+---------------+--------------------+---------------------------
+Base         | 0.12          | 0.08               | +0.00                     
+Hombro       | 0.09          | 0.05               | +0.00                     
+Codo         | 0.12          | 0.07               | +0.00                     
+Muñeca       | 0.12          | 0.08               | +0.00                     
+Pinza        | 0.09          | 0.05               | +0.00                     
+
+== Barrido con corrección q_enviado = q_deseado + offset ==
+  Base    deseada  -60.00°  medida  -60.12°  e = +0.12°
+  Base    deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Base    deseada    0.00°  medida    0.00°  e = +0.00°
+  Base    deseada   30.00°  medida   29.91°  e = +0.09°
+  Base    deseada   60.00°  medida   60.12°  e = -0.12°
+  Hombro  deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Hombro  deseada  -15.00°  medida  -14.96°  e = -0.04°
+  Hombro  deseada    0.00°  medida    0.00°  e = +0.00°
+  Hombro  deseada   15.00°  medida   14.96°  e = +0.04°
+  Hombro  deseada   30.00°  medida   29.91°  e = +0.09°
+  Codo    deseada  -40.00°  medida  -39.88°  e = -0.12°
+  Codo    deseada  -20.00°  medida  -19.94°  e = -0.06°
+  Codo    deseada    0.00°  medida    0.00°  e = +0.00°
+  Codo    deseada   20.00°  medida   19.94°  e = +0.06°
+  Codo    deseada   40.00°  medida   39.88°  e = +0.12°
+  Muñeca  deseada  -60.00°  medida  -60.12°  e = +0.12°
+  Muñeca  deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Muñeca  deseada    0.00°  medida    0.00°  e = +0.00°
+  Muñeca  deseada   30.00°  medida   29.91°  e = +0.09°
+  Muñeca  deseada   60.00°  medida   60.12°  e = -0.12°
+  Pinza   deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Pinza   deseada  -15.00°  medida  -14.96°  e = -0.04°
+  Pinza   deseada    0.00°  medida    0.00°  e = +0.00°
+  Pinza   deseada   15.00°  medida   14.96°  e = +0.04°
+  Pinza   deseada   30.00°  medida   29.91°  e = +0.09°
+
+articulación | error máx [°] | error prom |e| [°] | error medio [°]
+-------------+---------------+--------------------+----------------
+Base         | 0.12          | 0.08               | +0.00          
+Hombro       | 0.09          | 0.05               | +0.00          
+Codo         | 0.12          | 0.07               | +0.00          
+Muñeca       | 0.12          | 0.08               | +0.00          
+Pinza        | 0.09          | 0.05               | +0.00          
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act05_calibracion
+
+$ ros2 run px100_lab5 cinematica_directa --actividad7
+Parámetros DH (estándar):
+i | θ_i        | d_i [mm] | a_i [mm] | α_i 
+--+------------+----------+----------+-----
+1 | q1         | 89.45    | 0.00     | -90°
+2 | q2 -72.68° | 0.00     | 105.80   | 0°  
+3 | q3 +72.68° | 0.00     | 101.00   | 0°  
+4 | q4         | 0.00     | 119.00   | 0°  
+TCP: T_04 · Rx(90°)  (x del TCP en la dirección de la pinza, z hacia arriba con q = 0)
+[lab5_cinematica_directa] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+
+Configuración 1: q = [0.0, 0.0, 0.0, 0.0] °
+  DH        : x =   251.50 mm   y =    -0.00 mm   z =   190.45 mm
+              roll =    0.00°   pitch =    0.00°   yaw =    0.00°
+  TF de RViz: x =   251.50 mm   y =    -0.00 mm   z =   190.45 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 0.000 mm
+
+Configuración 2: q = [25.0, 25.0, 20.0, -20.0] °
+  DH        : x =   227.03 mm   y =   105.87 mm   z =    45.97 mm
+              roll =    0.00°   pitch =   25.00°   yaw =   25.00°
+  TF de RViz: x =   227.28 mm   y =   105.63 mm   z =    46.36 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 0.524 mm
+
+Configuración 3: q = [-35.0, 35.0, -30.0, 30.0] °
+  DH        : x =   230.86 mm   y =  -161.65 mm   z =    77.06 mm
+              roll =    0.00°   pitch =   35.00°   yaw =  -35.00°
+  TF de RViz: x =   231.16 mm   y =  -161.24 mm   z =    77.41 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 0.615 mm
+
+Configuración 4: q = [85.0, -20.0, 55.0, 25.0] °
+  DH        : x =    11.97 mm   y =   136.77 mm   z =    34.14 mm
+              roll =    0.00°   pitch =   60.00°   yaw =   85.00°
+  TF de RViz: x =    11.84 mm   y =   136.48 mm   z =    33.75 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 0.502 mm
+
+Configuración 5: q = [80.0, -35.0, 55.0, -45.0] °
+  DH        : x =    29.63 mm   y =   168.04 mm   z =   206.00 mm
+              roll =    0.00°   pitch =  -25.00°   yaw =   80.00°
+  TF de RViz: x =    29.52 mm   y =   168.42 mm   z =   204.98 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 1.097 mm
+
+Tabla en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act11_cinematica_directa/tabla.md (modo rviz)
+
+$ ros2 run px100_lab5 cinematica_inversa --pruebas
+[lab5_cinematica_inversa] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+
+[1] al frente, pinza horizontal: x=200 y=0 z=120 mm, θ=0°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |     0.0 |   114.4 |   156.7 |    88.8 |  213.4 | no     | Hombro = 114.4° fuera de [-95.0, 95.0]°; Codo = 156.7° fuera
+frente | arriba |     0.0 |   -10.4 |    57.9 |   -47.5 |   75.6 | sí     |                                                             
+atras  | arriba |  -180.0 |   -24.3 |   156.7 |    47.5 |  244.6 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Codo = 156.7° fuer
+atras  | abajo  |  -180.0 |  -149.1 |    57.9 |   -88.8 |  256.6 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Hombro = -149.1° f
+  Solución elegida: base frente, codo arriba (Δq = 75.6°)
+  TCP medido: (200.2, -0.0, 120.0) mm | error 0.2 mm
+
+[2] izquierda, pinza a 45°: x=180 y=90 z=60 mm, θ=45°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |    26.6 |    97.3 |  -175.4 |   123.0 |  309.5 | no     | Hombro = 97.3° fuera de [-95.0, 95.0]°; Codo = -175.4° fuera
+frente | arriba |    26.6 |    -2.0 |    30.0 |    17.0 |   75.6 | sí     |                                                             
+atras  | arriba |  -153.4 |   -32.6 |  -175.4 |   -17.0 |  281.7 | no     | Base = -153.4° fuera de [-140.0, 140.0]°; Codo = -175.4° fue
+atras  | abajo  |  -153.4 |  -132.0 |    30.0 |  -123.0 |  211.7 | no     | Base = -153.4° fuera de [-140.0, 140.0]°; Hombro = -132.0° f
+  Solución elegida: base frente, codo arriba (Δq = 75.6°)
+  TCP medido: (180.0, 90.5, 60.4) mm | error 0.6 mm
+
+[3] derecha, cerca de la mesa: x=150 y=-120 z=40 mm, θ=70°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |   -38.7 |    86.9 |  -148.0 |   131.1 |  238.4 | no     | Codo = -148.0° fuera de [-100.0, 95.0]°; Muñeca = 131.1° fue
+frente | arriba |   -38.7 |    13.7 |     2.6 |    53.7 |   81.2 | sí     |                                                             
+atras  | arriba |   141.3 |   -48.3 |  -148.0 |   -53.7 |  228.0 | no     | Base = 141.3° fuera de [-140.0, 140.0]°; Codo = -148.0° fuer
+atras  | abajo  |   141.3 |  -121.6 |     2.6 |  -131.1 |  223.9 | no     | Base = 141.3° fuera de [-140.0, 140.0]°; Hombro = -121.6° fu
+  Solución elegida: base frente, codo arriba (Δq = 81.2°)
+  TCP medido: (149.9, -120.1, 39.6) mm | error 0.4 mm
+
+[4] lateral, base a 90°: x=0 y=190 z=100 mm, θ=20°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |    90.0 |   100.0 |   161.0 |   119.0 |  231.0 | no     | Hombro = 100.0° fuera de [-95.0, 95.0]°; Codo = 161.0° fuera
+frente | arriba |    90.0 |   -21.1 |    53.6 |   -12.5 |  157.3 | sí     |                                                             
+atras  | arriba |   -90.0 |   -13.5 |   161.0 |    12.5 |  173.6 | no     | Codo = 161.0° fuera de [-100.0, 95.0]°                      
+atras  | abajo  |   -90.0 |  -134.6 |    53.6 |  -119.0 |  238.9 | no     | Hombro = -134.6° fuera de [-95.0, 95.0]°; Muñeca = -119.0° f
+  Solución elegida: base frente, codo arriba (Δq = 157.3°)
+  TCP medido: (-0.1, 190.0, 100.1) mm | error 0.1 mm
+
+[5] pinza vertical hacia la mesa: x=130 y=30 z=25 mm, θ=90°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |    13.0 |    94.9 |  -164.3 |   159.4 |  310.6 | no     | Codo = -164.3° fuera de [-100.0, 95.0]°; Muñeca = 159.4° fue
+frente | arriba |    13.0 |     6.0 |    19.0 |    65.0 |  117.8 | sí     |                                                             
+atras  | arriba |  -167.0 |   -40.6 |  -164.3 |   -65.0 |  341.6 | no     | Base = -167.0° fuera de [-140.0, 140.0]°; Codo = -164.3° fue
+atras  | abajo  |  -167.0 |  -129.5 |    19.0 |  -159.4 |  317.2 | no     | Base = -167.0° fuera de [-140.0, 140.0]°; Hombro = -129.5° f
+  Solución elegida: base frente, codo arriba (Δq = 117.8°)
+  TCP medido: (129.8, 29.7, 25.1) mm | error 0.3 mm
+
+[6] alto, pinza apuntando arriba: x=120 y=0 z=260 mm, θ=-60°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |     0.0 |    85.9 |   159.2 |    54.9 |  162.3 | no     | Codo = 159.2° fuera de [-100.0, 95.0]°                      
+frente | arriba |     0.0 |   -36.8 |    55.4 |   -78.6 |  154.8 | sí     |                                                             
+atras  | arriba |  -180.0 |     2.1 |   159.2 |    78.6 |  239.0 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Codo = 159.2° fuer
+atras  | abajo  |  -180.0 |  -120.5 |    55.4 |   -54.9 |  262.6 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Hombro = -120.5° f
+  Solución elegida: base frente, codo arriba (Δq = 154.8°)
+  TCP medido: (120.4, -0.0, 259.7) mm | error 0.5 mm
+
+[7] codo arriba y codo abajo válidos: x=220 y=0 z=160 mm, θ=45°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                  
+-------+--------+---------+---------+---------+---------+--------+--------+-----------------------------------------
+frente | abajo  |     0.0 |    29.2 |   -83.5 |    99.2 |  235.1 | sí     |                                         
+frente | arriba |     0.0 |    18.7 |   -61.9 |    88.2 |  211.3 | sí     |                                         
+atras  | arriba |  -180.0 |   -53.3 |   -83.5 |   -88.2 |  228.1 | no     | Base = -180.0° fuera de [-140.0, 140.0]°
+atras  | abajo  |  -180.0 |   -63.9 |   -61.9 |   -99.2 |  217.5 | no     | Base = -180.0° fuera de [-140.0, 140.0]°
+  Solución elegida: base frente, codo arriba (Δq = 211.3°)
+  TCP medido: (220.0, -0.0, 159.6) mm | error 0.4 mm
+
+[8] fuera del alcance (no alcanzable): x=380 y=0 z=100 mm, θ=0°
+  NO ALCANZABLE: el centro de la muñeca queda fuera del anillo de alcance (alcance máximo del TCP 326 mm; r = 380 mm).
+
+[9] detrás del robot: x=-170 y=0 z=120 mm, θ=0°
+base   | codo   | q1      | q2      | q3      | q4      | Δq     | válida | motivo                                                      
+-------+--------+---------+---------+---------+---------+--------+--------+-------------------------------------------------------------
+frente | abajo  |  -180.0 |   110.7 |   140.6 |   108.7 |  286.9 | no     | Base = -180.0° fuera de [-140.0, 140.0]°; Hombro = 110.7° fu
+frente | arriba |  -180.0 |   -27.2 |    74.0 |   -46.9 |  266.8 | no     | Base = -180.0° fuera de [-140.0, 140.0]°                    
+atras  | arriba |     0.0 |    -7.5 |   140.6 |    46.9 |  208.3 | no     | Codo = 140.6° fuera de [-100.0, 95.0]°                      
+atras  | abajo  |     0.0 |  -145.3 |    74.0 |  -108.7 |  290.0 | no     | Hombro = -145.3° fuera de [-95.0, 95.0]°; Muñeca = -108.7° f
+  ALCANZABLE GEOMÉTRICAMENTE, pero todas las soluciones violan límites.
+
+Tabla en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act12_cinematica_inversa/tabla.md (modo rviz)
+
+$ ros2 run px100_lab5 ensenanza --demo
+[lab5_ensenanza] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+== Enseñanza: mover a cada pose y guardarla ==
+  Pose 1 "reposo" = [0.0, 0.0, 0.0, 0.0, 0.0]
+  Pose 2 "mirar_izquierda" = [60.0, -10.0, 20.0, 10.0, 0.0]
+  Pose 3 "recoger_izq" = [60.0, 5.0, 20.0, 40.0, 30.0]
+  Pose 4 "cerrar_pinza" = [60.0, 5.0, 20.0, 40.0, -20.0]
+  Pose 5 "levantar" = [30.0, -15.0, 10.0, -10.0, -20.0]
+  Pose 6 "mirar_derecha" = [-50.0, 0.0, 25.0, 20.0, -20.0]
+  Pose 7 "soltar_der" = [-50.0, 5.0, 20.0, 40.0, 30.0]
+  Pose 8 "saludo" = [0.0, -30.0, -40.0, -20.0, 25.0]
+  8 poses guardadas en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act13_ensenanza/poses_demo.yaml
+# | nombre          | Base  | Hombro | Codo  | Muñeca | Pinza
+--+-----------------+-------+--------+-------+--------+------
+1 | reposo          | 0.0   | 0.0    | 0.0   | 0.0    | 0.0  
+2 | mirar_izquierda | 60.0  | -10.0  | 20.0  | 10.0   | 0.0  
+3 | recoger_izq     | 60.0  | 5.0    | 20.0  | 40.0   | 30.0 
+4 | cerrar_pinza    | 60.0  | 5.0    | 20.0  | 40.0   | -20.0
+5 | levantar        | 30.0  | -15.0  | 10.0  | -10.0  | -20.0
+6 | mirar_derecha   | -50.0 | 0.0    | 25.0  | 20.0   | -20.0
+7 | soltar_der      | -50.0 | 5.0    | 20.0  | 40.0   | 30.0 
+8 | saludo          | 0.0   | -30.0  | -40.0 | -20.0  | 25.0 
+  transición = 2 s, pausa = 0.4 s
+
+== Reproducción con transición de 2.0 s ==
+  Reproduciendo 8 poses (transición 2 s, 19.2 s). Espacio o x para detener.
+    -> 1. reposo
+    -> 2. mirar_izquierda
+    -> 3. recoger_izq
+    -> 4. cerrar_pinza
+    -> 5. levantar
+    -> 6. mirar_derecha
+    -> 7. soltar_der
+    -> 8. saludo
+
+== Reproducción con transición de 1.4 s ==
+  Reproduciendo 8 poses (transición 1.4 s, 14.4 s). Espacio o x para detener.
+    -> 1. reposo
+    -> 2. mirar_izquierda
+    -> 3. recoger_izq
+    -> 4. cerrar_pinza
+    -> 5. levantar
+    -> 6. mirar_derecha
+    -> 7. soltar_der
+    -> 8. saludo
+
+== Reproducción detenida a los 5 s ==
+  Reproduciendo 8 poses (transición 1.5 s, 15.2 s). Espacio o x para detener.
+    -> 1. reposo
+    -> 2. mirar_izquierda
+    -> 3. recoger_izq
+  Reproducción DETENIDA en [60.0, 4.1, 20.0, 38.3, 28.3]
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act13_ensenanza
+
+$ ros2 run px100_lab5 trazado --figura cuadrado
+[lab5_trazado] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+Figura "cuadrado": 835 puntos cartesianos resueltos con IK (27.8 s). Rango articular:
+  Base    [  -14.9,    14.9]°
+  Hombro  [  -16.3,    29.5]°
+  Codo    [  -12.9,    49.3]°
+  Muñeca  [   22.4,    43.4]°
+Error de trazo: medio 0.45 mm, máximo 1.23 mm
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act14_trazado
+
+$ ros2 run px100_lab5 trazado --figura triangulo
+[lab5_trazado] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+Figura "triangulo": 654 puntos cartesianos resueltos con IK (21.8 s). Rango articular:
+  Base    [  -14.4,    14.4]°
+  Hombro  [  -13.6,    24.4]°
+  Codo    [   -4.0,    46.1]°
+  Muñeca  [   22.8,    39.5]°
+Error de trazo: medio 0.43 mm, máximo 1.15 mm
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act14_trazado
+
+$ ros2 run px100_lab5 trazado --figura circulo
+[lab5_trazado] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+Figura "circulo": 680 puntos cartesianos resueltos con IK (22.7 s). Rango articular:
+  Base    [  -12.1,    12.1]°
+  Hombro  [  -11.6,    27.5]°
+  Codo    [   -9.3,    49.2]°
+  Muñeca  [   22.4,    42.7]°
+Error de trazo: medio 0.49 mm, máximo 1.29 mm
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act14_trazado
+
+$ ros2 run px100_lab5 trazado --figura iniciales
+[lab5_trazado] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+Figura "iniciales": 836 puntos cartesianos resueltos con IK (27.9 s). Rango articular:
+  Base    [  -10.6,    14.0]°
+  Hombro  [   -7.5,    28.9]°
+  Codo    [  -20.9,    44.5]°
+  Muñeca  [   23.1,    55.1]°
+Error de trazo: medio 0.49 mm, máximo 1.16 mm
+Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act14_trazado
+
+$ ros2 run px100_lab5 coreografia --cuenta 0
+[lab5_coreografia] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+Coreografía "Dubidubidu (Chipi Chipi Chapa Chapa) - Christell" - 28 keyframes, 62.0 s
+inicio [s] | sección  
+-----------+----------
+  0.00     | intro    
+  8.00     | estrofa_1
+ 20.00     | coro_1   
+ 32.00     | estrofa_2
+ 42.00     | coro_2   
+ 54.00     | final    
+Rango por articulación [°]: Base -90..90, Hombro -30..20, Codo -45..25, Muñeca -45..40, Pinza -40..40
+Velocidad pico [°/s]: Base 93, Hombro 30, Codo 51, Muñeca 64, Pinza 102
+Validación OK.
+  ¡PLAY!
+  [  0.00 s] intro
+  [  8.00 s] estrofa_1
+  [ 20.00 s] coro_1
+  [ 32.00 s] estrofa_2
+  [ 42.00 s] coro_2
+  [ 54.00 s] final
+Coreografía terminada en HOME. Resultados en /home/juan/ros2_lyrical/phantom_ws/src/RoboticaLab5/resultados/rviz/act15_coreografia
+

@@ -1,0 +1,20 @@
+flowchart TD
+    A([Inicio]) --> B["ros2 launch px100_lab5 lab5.launch.py<br/>controlador + robot_state_publisher + TF tcp + RViz"]
+    B --> C{"¿Llega /joint_states?"}
+    C -- no --> C1["Error: revisar launch, puerto USB,<br/>IDs y alimentación"] --> Z([Fin])
+    C -- sí --> D["Cargar lab5.yaml + limites.yaml + calibracion.yaml<br/>publicar velocidad del perfil"]
+    D --> E["Elegir programa (actividad 4 a 15)"]
+    E --> F["Generar el objetivo<br/>ángulos · IK de puntos cartesianos · poses YAML · coreografía"]
+    F --> G["Planificar trayectoria<br/>(lineal / cúbica / quíntica / seno)"]
+    G --> H{"Validar TODAS las muestras<br/>límites seguros · mesa y base · velocidad"}
+    H -- falla --> H1["Rechazar e informar la causa<br/>(no se envía nada)"] --> E
+    H -- ok --> I["Enviar /pincher/command a 30 Hz<br/>q_enviado = q_deseado + offset de cero"]
+    I --> J["Leer /joint_states y registrar<br/>deseado · enviado · medido"]
+    J --> K{"¿Detener? (tecla, Ctrl+C,<br/>parada de software)"}
+    K -- sí --> K1["Mantener la última posición<br/>y salir de forma ordenada"] --> Z
+    K -- no --> L{"¿Fin de la trayectoria?"}
+    L -- no --> I
+    L -- sí --> M["Esperar llegada (tolerancia 2°)"]
+    M --> N{"¿Más movimientos?"}
+    N -- sí --> F
+    N -- no --> O["Volver a HOME · guardar CSV, tablas y gráficas"] --> Z

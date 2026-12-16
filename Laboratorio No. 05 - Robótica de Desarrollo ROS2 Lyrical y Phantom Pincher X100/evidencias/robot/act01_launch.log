@@ -1,0 +1,408 @@
+[INFO] [launch]: All log files can be found below /home/juan/.ros/log/2026-12-15-15-24-13-364988-JuanRuiz-Acer-538
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [551]
+[INFO] [control_servo-2]: process started with pid [552]
+[INFO] [static_transform_publisher-3]: process started with pid [553]
+[INFO] [rviz2-4]: process started with pid [554]
+[robot_state_publisher-1] [INFO] [1797366253.695932812] [robot_state_publisher]: Robot initialized
+[static_transform_publisher-3] [INFO] [1797366253.697395412] [tcp_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.119000', '0.000000', '0.000000')
+[static_transform_publisher-3] rotation: ('0.707107', '0.000000', '0.000000', '0.707107')
+[static_transform_publisher-3] from 'link4' to 'tcp'
+[control_servo-2] [INFO] [1797366254.360612714] [pincher_controller]: Puerto /dev/ttyUSB0 abierto a 1000000 baud, protocolo 1.0.
+[control_servo-2] [INFO] [1797366254.520355714] [pincher_controller]: Comunicación DYNAMIXEL inicializada correctamente.
+[control_servo-2] [INFO] [1797366254.521061214] [pincher_controller]: Controlador iniciado | modelo=AX-12A | use_hardware=True | articulaciones=['waist', 'shoulder', 'elbow', 'wrist', 'gripper']
+[rviz2-4] [INFO] [1797366255.538858317] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-4] [INFO] [1797366255.539104317] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-4] [INFO] [1797366255.612751817] [rviz2]: Stereo is NOT SUPPORTED
+[control_servo-2] [ERROR] [1797366290.630243197] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366306.120480294] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366306.159167994] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366332.549736447] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366332.617510548] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366458.728376552] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366461.017319620] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366461.164408819] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366461.493247616] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366464.150830493] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366464.209611892] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366464.245447692] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366464.303681492] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366464.339618791] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366470.364177265] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366470.466096454] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366476.895014250] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366476.998828050] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366485.457763321] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366503.237386550] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366503.294818949] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366503.340354449] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366505.823124632] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366505.859170732] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366505.936957231] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366508.183296316] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366605.565233527] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366605.601891327] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366616.038122997] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366616.120809898] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366677.338693509] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366677.374711210] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797366677.410177711] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [INFO] [1797366728.051653169] [pincher_controller]: Velocidad actualizada a 50 en 5/5 motores.
+[control_servo-2] [ERROR] [1797367070.267028999] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367089.894394163] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367194.586630912] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367194.623226312] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367200.348198100] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367200.405097600] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367200.441209099] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367202.075771695] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367203.168809592] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367204.415084689] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367205.300949887] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367205.650351586] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367205.777521785] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367206.614402771] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367207.989246944] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367208.118036341] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367208.208830440] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367208.265729939] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367208.869419127] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797367259.184728472] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367259.221561574] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367259.299019178] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367259.432786286] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367259.916145112] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367272.110446587] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367272.972785791] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367273.010249091] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367273.065250692] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367367.576309785] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367367.615781668] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367367.652111852] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367377.713447518] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [INFO] [1797367382.049713334] [pincher_controller]: Velocidad actualizada a 50 en 5/5 motores.
+[control_servo-2] [ERROR] [1797367484.590962786] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367526.303021441] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367526.361706249] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797367583.473315616] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367583.511777134] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367645.522734354] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367645.559681852] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367645.613206448] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367645.661237344] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367653.926263882] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367654.045432782] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367654.808559484] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367668.364647219] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367687.471843261] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367687.508749957] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797367910.247312460] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368067.630306325] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368067.669274425] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368067.711299925] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368068.314116226] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368079.813857758] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368081.406484064] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368081.450513264] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368081.486606264] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368081.738826765] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368082.136854966] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368085.810482178] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368085.866553578] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368086.629284780] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368086.702716481] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368088.162078366] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368092.503004079] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368092.549821678] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368092.585551277] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368092.630217576] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368092.665791376] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368095.149231526] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368096.845840756] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368096.955610651] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368097.034565747] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368097.284361136] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368097.320378335] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797368101.892164133] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797368102.006525728] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368102.259460117] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368102.305137015] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368105.205193110] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368105.247130609] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368105.565489199] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368105.661391696] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368105.697282695] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368117.169978314] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368117.238665702] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368117.277924996] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368117.365383181] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368135.745131956] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368135.792414356] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368155.230415179] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368155.267774078] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368155.308741476] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368155.356218174] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368187.466156396] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368216.973240739] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368258.622126406] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368267.086002473] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368378.192431957] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368378.228273057] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368378.263762956] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368378.300823956] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368378.347178256] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368381.938697335] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368382.329155533] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368382.371108733] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368382.426632432] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368382.500242232] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368383.959014124] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368384.533313423] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368385.241105621] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368386.788596417] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[robot_state_publisher-1] [INFO] [1797368408.196539235] [rclcpp]: signal_handler(signum=15)
+[static_transform_publisher-3] [INFO] [1797368408.205782735] [rclcpp]: signal_handler(signum=15)
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 553]
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 551]
+[control_servo-2] [ERROR] [1797368442.998330210] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368446.105438746] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368446.278694142] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797368446.530906537] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368457.897238241] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368457.936872941] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368523.362898838] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368523.398588638] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368607.905082819] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368675.106921627] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368733.643804515] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368733.786071114] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368736.835784557] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368740.865132620] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368741.044278405] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368741.128687498] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368741.660614053] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368772.886341850] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368773.021905250] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368775.014913257] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368775.050905058] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368775.096351658] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368775.141732158] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368775.188023558] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797368781.555832272] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368781.600997772] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368787.867336226] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368787.913734925] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368787.950609024] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368797.978750545] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368798.023191344] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368798.077049043] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368806.969404987] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368861.963151715] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368862.000436710] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797368862.039446204] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368927.040517552] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368927.103717897] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368951.320896270] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368972.478889569] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368981.698158530] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368981.742579428] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368981.791613726] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797368994.595476036] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369047.983241064] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369048.024968175] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369048.061677985] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369048.879591699] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369049.275085588] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[rviz2-4] [ERROR] [1797369085.387564794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleAirpump.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.396515494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleAirpump.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.398226094] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleBase.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.398428294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleBase.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.399126594] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canastilla.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.399271494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canastilla.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.400215294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaAzul.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.400602094] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaAzul.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.401162494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.401350894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.402005994] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaVerde.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.402237894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaVerde.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.402473094] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.402575494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.403407094] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaAmarilla.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.403558894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaAmarilla.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.403662894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.403812294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.404840794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaRojo.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.405073994] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/canecaRojo.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.405287194] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.405389594] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/canecaGrande.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.406381794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleBaseBrazo.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.406596194] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleBaseBrazo.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.408883694] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleMultitoma.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.409167594] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleArbotix.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.409528894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleMultitoma.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.411173394] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.411351294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.415395694] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.415576794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.417338494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.417591994] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.419142194] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.419312794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.420028294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f4.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.420198794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f4.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.421040694] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.421214994] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.422056294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.422195294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.422793894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.422957894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.423833594] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.424292394] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f10.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.425098594] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.425239494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.426009494] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f4.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.426198794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f4.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.427365794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.427647594] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.428349294] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.428482394] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.429549794] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.429722094] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.430458994] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.430638194] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f3.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.431298394] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f2.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.431475194] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/f2.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.432306894] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.432479094] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.434122295] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/acopleSuctionCupGripper.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.434296695] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/acopleSuctionCupGripper.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.434463895] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/acopleSuctionCupGripper.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.434572295] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/acopleSuctionCupGripper.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.435563795] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/finger.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.435701195] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/finger.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.436741795] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/finger.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.436907295] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/finger.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.437573995] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/gripper_base.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.437708095] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/gripper_base.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.438653895] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.438817395] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/visual/ax12.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.439552795] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/suctionCupGripper.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.439822595] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/suctionCupGripper.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.440153095] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/suctionCupGripper.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.440427495] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/suctionCupGripper.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.441610495] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleRaspberrypi.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.442037795] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleRaspberrypi.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.443183295] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleSoporteC270Webcam.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.443464695] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/DAE/ensambleSoporteC270Webcam.dae]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.449295795] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/zonaCircular146mm.stl]: Unknown exception
+[rviz2-4] [ERROR] [1797369085.449550695] [rviz2]: Could not load resource [package://phantomx_pincher_description/meshes/STL/zonaCircular146mm.stl]: Unknown exception
+[control_servo-2] [ERROR] [1797369134.270588313] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[rviz2-4] [INFO] [1797369136.436414583] [rclcpp]: signal_handler(signum=15)
+[ERROR] [rviz2-4]: process has died [pid 554, exit code -11, cmd '/opt/ros/lyrical/lib/rviz2/rviz2 -d /home/juan/ros2_lyrical/phantom_ws/install/px100_lab5/share/px100_lab5/rviz/lab5.rviz --ros-args -r __node:=rviz2'].
+[control_servo-2] [ERROR] [1797369164.969587329] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369165.199237227] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369165.241750627] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369165.590125225] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369165.627625324] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369175.956888799] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369214.313799874] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369214.379497880] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369337.941829469] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369337.987564169] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369339.346086775] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369343.818270492] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369346.728894325] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369346.764979325] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369346.860614527] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369346.993755430] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369420.922204166] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369441.798359740] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369450.142570476] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369450.213786275] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369450.250808675] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369451.035671861] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369451.097423760] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369467.242290140] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369467.279238639] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369467.315142438] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369587.086430479] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369587.121551979] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369587.157014179] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369600.206532545] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369605.150363239] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369605.198669239] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369609.854155347] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369633.278819518] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369635.934219513] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369636.064667612] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369770.465617928] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369770.500812828] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] Incorrect status packet!
+[control_servo-2] [ERROR] [1797369792.366386404] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369792.481980504] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369792.607485605] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369792.643034105] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369875.924489743] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369875.997283243] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369900.164409913] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369900.728462313] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369900.773488913] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369900.853546813] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369900.900693613] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369904.361861618] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369904.422376818] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369904.565503218] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369907.667900722] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369907.721318722] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369907.772241122] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369907.837501222] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369911.401812428] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369911.499828628] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369911.557480228] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369911.593405628] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369916.074789819] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369916.126585219] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369925.052054576] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369926.374414381] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369926.490112182] [pincher_controller]: ID 3: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369932.907237009] [pincher_controller]: ID 4: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369932.953940709] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797369932.999235609] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797370142.230134263] [pincher_controller]: ID 5: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797370142.283195462] [pincher_controller]: ID 1: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [ERROR] [1797370169.163263062] [pincher_controller]: ID 2: error leyendo Present Position: [TxRxResult] There is no status packet!
+[control_servo-2] [FATAL] [1797370211.503774660] [pincher_controller]: Error fatal: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:427
+[control_servo-2] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:427
+[control_servo-2] [INFO] [1797370211.593312963] [pincher_controller]: Puerto DYNAMIXEL cerrado.
+[control_servo-2] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:427
+[control_servo-2] Traceback (most recent call last):
+[control_servo-2]   File "/home/juan/ros2_lyrical/phantom_ws/install/pincher_control/lib/pincher_control/control_servo", line 33, in <module>
+[control_servo-2]     sys.exit(load_entry_point('pincher-control', 'console_scripts', 'control_servo')())
+[control_servo-2]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[control_servo-2]   File "/home/juan/ros2_lyrical/phantom_ws/build/pincher_control/pincher_control/control_servo.py", line 512, in main
+[control_servo-2]     rclpy.spin(node)
+[control_servo-2]     ~~~~~~~~~~^^^^^^
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[control_servo-2]     executor.spin_once()
+[control_servo-2]     ~~~~~~~~~~~~~~~~~~^^
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[control_servo-2]     self._spin_once_impl(timeout_sec)
+[control_servo-2]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1025, in _spin_once_impl
+[control_servo-2]     raise exception
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 351, in _execute_coroutine_step
+[control_servo-2]     result = coro.send(None)
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 683, in handler
+[control_servo-2]     await call_coroutine()
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 535, in _execute
+[control_servo-2]     await await_or_execute(tmr.callback)
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 139, in await_or_execute
+[control_servo-2]     return callback(*args)
+[control_servo-2]   File "/home/juan/ros2_lyrical/phantom_ws/build/pincher_control/pincher_control/control_servo.py", line 483, in state_timer_callback
+[control_servo-2]     self.joint_state_publisher.publish(msg)
+[control_servo-2]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+[control_servo-2]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/publisher.py", line 67, in publish
+[control_servo-2]     self.__publisher.publish(msg)
+[control_servo-2]     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+[control_servo-2] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:427
+[ERROR] [control_servo-2]: process has died [pid 552, exit code 1, cmd '/home/juan/ros2_lyrical/phantom_ws/install/pincher_control/lib/pincher_control/control_servo --ros-args -r __node:=pincher_controller --params-file /tmp/launch_params_ezfm8hm7'].

@@ -1,0 +1,67 @@
+# Poses enseñadas - Actividad 13 (2026-12-14 12:14)
+tiempo_transicion: 2.0
+pausa: 0.4
+unidades: grados
+articulaciones:
+- waist
+- shoulder
+- elbow
+- wrist
+- gripper
+poses:
+- nombre: reposo
+  q:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+- nombre: mirar_izquierda
+  q:
+  - 60.0
+  - -10.0
+  - 20.0
+  - 10.0
+  - 0.0
+- nombre: recoger_izq
+  q:
+  - 60.0
+  - 5.0
+  - 20.0
+  - 40.0
+  - 30.0
+- nombre: cerrar_pinza
+  q:
+  - 60.0
+  - 5.0
+  - 20.0
+  - 40.0
+  - -20.0
+- nombre: levantar
+  q:
+  - 30.0
+  - -15.0
+  - 10.0
+  - -10.0
+  - -20.0
+- nombre: mirar_derecha
+  q:
+  - -50.0
+  - 0.0
+  - 25.0
+  - 20.0
+  - -20.0
+- nombre: soltar_der
+  q:
+  - -50.0
+  - 5.0
+  - 20.0
+  - 40.0
+  - 30.0
+- nombre: saludo
+  q:
+  - 0.0
+  - -30.0
+  - -40.0
+  - -20.0
+  - 25.0

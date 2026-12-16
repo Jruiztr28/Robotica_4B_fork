@@ -1,0 +1,38 @@
+== Actividad 1 - Tue Dec 15 03:23:56 PM -05 2026
+
+== Cerrando controladores anteriores (si quedó alguno abierto)
+
+== Paso 3: U2D2 conectado a WSL
+BUSID  VID:PID    DEVICE                                                        STATE
+1-4    0403:0000  USB Serial Converter                                          Attached
+crw-rw---- 1 root dialout 188, 0 Dec 15 15:23 /dev/ttyUSB0
+>> Contraseña de Ubuntu para dar permiso al puerto:
+
+== Paso 4: escaneo de IDs (protocolo 1.0, 1 Mbps, IDs 0..20)
+[INFO] [1797366250.292033382] [dynamixel_scanner]: Escaneando IDs 0..20 en /dev/ttyUSB0, 1000000 baud, protocolo 1.0.
+[INFO] [1797366250.350706583] [dynamixel_scanner]: ID detectado: 1 | model_number=12
+[INFO] [1797366250.382786883] [dynamixel_scanner]: ID detectado: 2 | model_number=12
+[INFO] [1797366250.414773784] [dynamixel_scanner]: ID detectado: 3 | model_number=12
+[INFO] [1797366250.446748484] [dynamixel_scanner]: ID detectado: 4 | model_number=12
+[INFO] [1797366250.478852785] [dynamixel_scanner]: ID detectado: 5 | model_number=12
+[INFO] [1797366250.992072891] [dynamixel_scanner]: IDs encontrados: [1, 2, 3, 4, 5]
+
+-- Posición actual de cada motor (solo lectura)
+Lectura 1:
+  waist: raw=511 -> -0.3 deg (torque=0)
+  shoulder: raw=511 -> +0.3 deg (torque=0)
+  elbow: raw=511 -> +0.3 deg (torque=0)
+  wrist: raw=511 -> +0.3 deg (torque=0)
+  gripper: raw=512 -> +0.0 deg (torque=0)
+
+== Paso 5: controlador con el robot real + RViz (no mueve el robot)
+[INFO] [1797366254.360612714] [pincher_controller]: Puerto /dev/ttyUSB0 abierto a 1000000 baud, protocolo 1.0.
+[INFO] [1797366254.520355714] [pincher_controller]: Comunicación DYNAMIXEL inicializada correctamente.
+[INFO] [1797366254.521061214] [pincher_controller]: Controlador iniciado | modelo=AX-12A | use_hardware=True | articulaciones=['waist', 'shoulder', 'elbow', 'wrist', 'gripper']
+-- /joint_states (rad): waist, shoulder, elbow, wrist, gripper
+array('d', [-0.005118267601156391, 0.005118267601156391, 0.005118267601156391, 0.005118267601156391, 0.0])
+---
+
+== Compara el robot real con RViz: deben coincidir (brazo recto = todo en ~0).
+Evidencia guardada en lab5_evidencias/act01_preparacion.txt
+Para cerrar: SOSTÉN EL BRAZO y presiona Ctrl+C (se apaga el torque).
