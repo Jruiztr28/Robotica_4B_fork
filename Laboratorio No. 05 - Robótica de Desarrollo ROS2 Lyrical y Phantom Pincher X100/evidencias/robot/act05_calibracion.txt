@@ -1,0 +1,74 @@
+[lab5_calibracion] modo=ros | límites: lab5.yaml (provisionales) | offsets: lab5.yaml [0.0, 0.0, 0.0, 0.0, 0.0]°
+
+== Barrido sin corrección (lectura cruda del servo) ==
+  Base    deseada  -60.00°  medida  -59.82°  e = -0.18°
+  Base    deseada  -30.00°  medida  -30.35°  e = +0.35°
+  Base    deseada    0.00°  medida   -0.59°  e = +0.59°
+  Base    deseada   30.00°  medida   29.33°  e = +0.67°
+  Base    deseada   60.00°  medida   59.53°  e = +0.47°
+  Hombro  deseada  -30.00°  medida  -31.05°  e = +1.05°
+  Hombro  deseada  -15.00°  medida  -15.84°  e = +0.84°
+  Hombro  deseada    0.00°  medida    0.16°  e = -0.16°
+  Hombro  deseada   15.00°  medida   15.84°  e = -0.84°
+  Hombro  deseada   30.00°  medida   31.38°  e = -1.38°
+  Codo    deseada  -40.00°  medida  -40.16°  e = +0.16°
+  Codo    deseada  -20.00°  medida  -20.25°  e = +0.25°
+  Codo    deseada    0.00°  medida    0.59°  e = -0.59°
+  Codo    deseada   20.00°  medida   21.10°  e = -1.10°
+  Codo    deseada   40.00°  medida   41.06°  e = -1.06°
+  Muñeca  deseada  -60.00°  medida  -59.24°  e = -0.76°
+  Muñeca  deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Muñeca  deseada    0.00°  medida    0.00°  e = +0.00°
+  Muñeca  deseada   30.00°  medida   30.21°  e = -0.21°
+  Muñeca  deseada   60.00°  medida   59.82°  e = +0.18°
+  Pinza   deseada  -90.00°  medida  -90.03°  e = +0.03°
+  Pinza   deseada  -75.00°  medida  -75.66°  e = +0.66°
+  Pinza   deseada  -60.00°  medida  -60.70°  e = +0.70°
+  Pinza   deseada  -45.00°  medida  -45.16°  e = +0.16°
+  Pinza   deseada  -30.00°  medida  -30.50°  e = +0.50°
+
+articulación | error máx [°] | error prom |e| [°] | desplazamiento de cero [°]
+-------------+---------------+--------------------+---------------------------
+Base         | 0.67          | 0.45               | +0.38                     
+Hombro       | 1.38          | 0.85               | -0.10                     
+Codo         | 1.10          | 0.63               | -0.47                     
+Muñeca       | 0.76          | 0.25               | -0.18                     
+Pinza        | 0.70          | 0.41               | +0.41                     
+
+== Barrido con corrección q_enviado = q_deseado + offset ==
+  Base    deseada  -60.00°  medida  -59.82°  e = -0.18°
+  Base    deseada  -30.00°  medida  -29.91°  e = -0.09°
+  Base    deseada    0.00°  medida   -0.29°  e = +0.29°
+  Base    deseada   30.00°  medida   29.91°  e = +0.09°
+  Base    deseada   60.00°  medida   60.12°  e = -0.12°
+  Hombro  deseada  -30.00°  medida  -31.43°  e = +1.43°
+  Hombro  deseada  -15.00°  medida  -15.84°  e = +0.84°
+  Hombro  deseada    0.00°  medida    0.00°  e = -0.00°
+  Hombro  deseada   15.00°  medida   15.75°  e = -0.75°
+  Hombro  deseada   30.00°  medida   31.09°  e = -1.09°
+  Codo    deseada  -40.00°  medida  -41.06°  e = +1.06°
+  Codo    deseada  -20.00°  medida  -21.41°  e = +1.41°
+  Codo    deseada    0.00°  medida   -0.59°  e = +0.59°
+  Codo    deseada   20.00°  medida   20.69°  e = -0.69°
+  Codo    deseada   40.00°  medida   40.76°  e = -0.76°
+  Muñeca  deseada  -60.00°  medida  -59.47°  e = -0.53°
+  Muñeca  deseada  -30.00°  medida  -30.51°  e = +0.51°
+  Muñeca  deseada    0.00°  medida   -0.29°  e = +0.29°
+  Muñeca  deseada   30.00°  medida   30.21°  e = -0.21°
+  Muñeca  deseada   60.00°  medida   59.82°  e = +0.18°
+  Pinza   deseada  -90.00°  medida  -89.44°  e = -0.56°
+  Pinza   deseada  -75.00°  medida  -75.07°  e = +0.07°
+  Pinza   deseada  -60.00°  medida  -60.41°  e = +0.41°
+  Pinza   deseada  -45.00°  medida  -45.16°  e = +0.16°
+  Pinza   deseada  -30.00°  medida  -30.21°  e = +0.21°
+
+articulación | error máx [°] | error prom |e| [°] | error medio [°]
+-------------+---------------+--------------------+----------------
+Base         | 0.29          | 0.15               | +0.00          
+Hombro       | 1.43          | 0.82               | +0.08          
+Codo         | 1.41          | 0.90               | +0.32          
+Muñeca       | 0.53          | 0.34               | +0.05          
+Pinza        | 0.56          | 0.28               | +0.06          
+
+Corrección guardada en /home/juan/ros2_lyrical/phantom_ws/install/px100_lab5/share/px100_lab5/config/calibracion.yaml
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act05_calibracion

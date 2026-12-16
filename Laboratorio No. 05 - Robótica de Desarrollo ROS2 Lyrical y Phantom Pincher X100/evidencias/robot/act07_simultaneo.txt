@@ -1,0 +1,14 @@
+[lab5_movimientos] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+  Configuración 3 [-35.0, 35.0, -30.0, 30.0, 0.0] no es segura (Hombro = 35.0° fuera de [-70.0, 30.0]°).
+    -> se usa [-35.0, 30.0, -30.0, 30.0, 0.0]
+  Configuración 1: [0.0, 0.0, 0.0, 0.0, 0.0]
+    TCP = (0.0, -0.0, 427.2) mm
+  Configuración 2: [25.0, 25.0, 20.0, -20.0, 0.0]
+    TCP = (142.4, 66.4, 377.9) mm
+  Configuración 3: [np.float64(-35.0), np.float64(30.0), np.float64(-30.0), np.float64(30.0), np.float64(0.0)]
+    TCP = (79.7, -55.8, 401.1) mm
+  Configuración 4: [85.0, -20.0, 55.0, 25.0, 0.0]
+    TCP = (8.8, 100.8, 357.4) mm
+  Configuración 5: [80.0, -35.0, 55.0, -45.0, 0.0]
+    TCP = (-10.8, -61.0, 393.3) mm
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act07_simultaneo

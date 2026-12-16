@@ -1,0 +1,13 @@
+[lab5_sinusoidal] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+  Codo: q0 = 20°, A = 10°, f = 0.2 Hz (15.0 s)
+  Codo: q0 = 20°, A = 10°, f = 0.5 Hz (6.0 s)
+  Codo: q0 = 20°, A = 25°, f = 0.2 Hz (15.0 s)
+  Codo: q0 = 20°, A = 25°, f = 0.5 Hz (6.0 s)
+
+A [°] | f [Hz] | Vel. pico [°/s] | Error máx. [°] | RMSE [°] | Retardo [ms]
+------+--------+-----------------+----------------+----------+-------------
+10    | 0.2    | 12.6            | 8.99           | 5.23     | 600         
+10    | 0.5    | 31.4            | 18.00          | 10.84    | 567         
+25    | 0.2    | 31.4            | 21.46          | 12.83    | 567         
+25    | 0.5    | 78.5            | 44.19          | 28.32    | 633         
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act10_sinusoidal

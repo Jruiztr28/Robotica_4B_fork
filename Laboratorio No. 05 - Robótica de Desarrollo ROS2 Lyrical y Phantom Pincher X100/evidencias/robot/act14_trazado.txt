@@ -1,0 +1,32 @@
+[lab5_trazado] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+Figura "cuadrado": 834 puntos cartesianos resueltos con IK (27.8 s). Rango articular:
+  Base    [  -26.5,    26.6]°
+  Hombro  [  -20.0,    26.1]°
+  Codo    [   89.8,   138.5]°
+  Muñeca  [   42.3,    60.9]°
+Error de trazo: medio 4.38 mm, máximo 12.31 mm
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act14_trazado
+[lab5_trazado] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+Figura "triangulo": 654 puntos cartesianos resueltos con IK (21.8 s). Rango articular:
+  Base    [  -25.1,    25.1]°
+  Hombro  [  -17.0,    21.2]°
+  Codo    [   97.0,   136.1]°
+  Muñeca  [   42.3,    59.9]°
+Error de trazo: medio 4.07 mm, máximo 8.05 mm
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act14_trazado
+[lab5_trazado] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+Figura "circulo": 680 puntos cartesianos resueltos con IK (22.7 s). Rango articular:
+  Base    [  -19.5,    19.5]°
+  Hombro  [  -19.8,    23.8]°
+  Codo    [   93.3,   138.5]°
+  Muñeca  [   42.3,    57.3]°
+Error de trazo: medio 4.44 mm, máximo 9.19 mm
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act14_trazado
+[lab5_trazado] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+Figura "iniciales": 836 puntos cartesianos resueltos con IK (27.9 s). Rango articular:
+  Base    [  -17.2,    23.6]°
+  Hombro  [  -13.0,    25.4]°
+  Codo    [   83.0,   133.9]°
+  Muñeca  [   42.3,    61.2]°
+Error de trazo: medio 5.33 mm, máximo 10.83 mm
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act14_trazado

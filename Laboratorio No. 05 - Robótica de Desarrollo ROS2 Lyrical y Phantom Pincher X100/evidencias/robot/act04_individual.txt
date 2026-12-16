@@ -1,0 +1,33 @@
+[lab5_articular] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+
+== Base ==
+  -> Base a 45.0°
+  -> Base a -45.0°
+  -> Base a 90.0°
+  -> regreso a la posición de referencia
+
+== Hombro ==
+  -> Hombro a 30.0°
+  -> Hombro a -30.0°
+  -> Hombro a 15.0°
+  -> regreso a la posición de referencia
+
+== Codo ==
+  -> Codo a 45.0°
+  -> Codo a -45.0°
+  -> Codo a 30.0°
+  -> regreso a la posición de referencia
+
+== Muñeca ==
+  -> Muñeca a 60.0°
+  -> Muñeca a -60.0°
+  -> Muñeca a 30.0°
+  -> regreso a la posición de referencia
+
+== Pinza ==
+  -> Pinza a -30.0°
+  -> Pinza a -90.0°
+  -> Pinza a -50.0°
+  -> regreso a la posición de referencia
+
+Registro y gráfica en /home/juan/px100_lab5_resultados/resultados/robot/act04_individual

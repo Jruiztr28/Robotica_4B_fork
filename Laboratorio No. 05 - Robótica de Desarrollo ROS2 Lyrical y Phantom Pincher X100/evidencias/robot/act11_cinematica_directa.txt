@@ -1,0 +1,43 @@
+Parámetros DH (estándar):
+i | θ_i        | d_i [mm] | a_i [mm] | α_i 
+--+------------+----------+----------+-----
+1 | q1         | 126.70   | 0.00     | -90°
+2 | q2 -90.00° | 0.00     | 106.00   | 0°  
+3 | q3 +0.00°  | 0.00     | 106.00   | 0°  
+4 | q4         | 0.00     | 88.50    | 0°  
+TCP: T_04 · Rx(90°)  (x del TCP en la dirección de la pinza, z hacia arriba con q = 0)
+[lab5_cinematica_directa] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+  Configuración 3 [-35.0, 35.0, -30.0, 30.0, 0.0] no es segura (Hombro = 35.0° fuera de [-70.0, 30.0]°).
+    -> se usa [-35.0, 30.0, -30.0, 30.0, 0.0]
+
+Configuración 1: q = [0.0, 0.0, 0.0, 0.0] °
+  DH        : x =     0.00 mm   y =    -0.00 mm   z =   427.20 mm
+              roll =    0.00°   pitch =  -90.00°   yaw =   -0.00°
+  TF de RViz: x =     1.00 mm   y =    -0.01 mm   z =   427.20 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 0.995 mm
+
+Configuración 2: q = [25.0, 25.0, 20.0, -20.0] °
+  DH        : x =   142.43 mm   y =    66.42 mm   z =   377.93 mm
+              roll =    0.00°   pitch =  -65.00°   yaw =   25.00°
+  TF de RViz: x =   149.26 mm   y =    68.44 mm   z =   373.16 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 8.578 mm
+
+Configuración 3: q = [np.float64(-35.0), np.float64(30.0), np.float64(-30.0), np.float64(30.0)] °
+  DH        : x =    79.66 mm   y =   -55.78 mm   z =   401.14 mm
+              roll =    0.00°   pitch =  -60.00°   yaw =  -35.00°
+  TF de RViz: x =    85.65 mm   y =   -59.10 mm   z =   398.99 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 7.181 mm
+
+Configuración 4: q = [85.0, -20.0, 55.0, 25.0] °
+  DH        : x =     8.82 mm   y =   100.80 mm   z =   357.39 mm
+              roll =    0.00°   pitch =  -30.00°   yaw =   85.00°
+  TF de RViz: x =     9.66 mm   y =   105.11 mm   z =   354.18 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 5.435 mm
+
+Configuración 5: q = [80.0, -35.0, 55.0, -45.0] °
+  DH        : x =   -10.76 mm   y =   -61.01 mm   z =   393.35 mm
+              roll =  180.00°   pitch =  -65.00°   yaw = -100.00°
+  TF de RViz: x =   -10.96 mm   y =   -64.47 mm   z =   392.26 mm
+  diferencia: modelo 0.000 mm | deseado vs referencia 3.640 mm
+
+Tabla en /home/juan/px100_lab5_resultados/resultados/robot/act11_cinematica_directa/tabla.md (modo robot)

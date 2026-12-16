@@ -1,0 +1,12 @@
+[lab5_coreografia] modo=offline | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+Coreografía "Dubidubidu (Chipi Chipi Chapa Chapa) - Christell" - 21 keyframes, 60.0 s
+inicio [s] | sección   
+-----------+-----------
+  0.00     | intro     
+ 19.00     | estrofa_1a
+ 32.00     | estrofa_1b
+ 45.00     | coro      
+Rango por articulación [°]: Base -55..90, Hombro -30..20, Codo 0..115, Muñeca -45..40, Pinza -88..0
+Velocidad pico [°/s]: Base 79, Hombro 23, Codo 83, Muñeca 52, Pinza 75
+Validación OK.
+Gráfica del plan en /home/juan/px100_lab5_resultados/resultados/offline/act15_coreografia

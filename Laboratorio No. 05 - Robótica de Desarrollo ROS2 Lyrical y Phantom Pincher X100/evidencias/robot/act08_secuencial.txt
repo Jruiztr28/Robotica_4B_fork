@@ -1,0 +1,11 @@
+[lab5_movimientos] modo=ros | límites: limites.yaml (Actividad 6) | offsets: calibracion.yaml (Actividad 5) [0.38, 0.1, 0.47, 0.18, 0.41]°
+  Configuración 3 [-35.0, 35.0, -30.0, 30.0, 0.0] no es segura (Hombro = 35.0° fuera de [-70.0, 30.0]°).
+    -> se usa [-35.0, 30.0, -30.0, 30.0, 0.0]
+  simultáneo: HOME -> configuración 2 (1.00 s planificados)
+  secuencial: HOME -> configuración 2 (4.00 s planificados)
+
+Modo       | Tiempo [s] | Recorrido TCP [mm] | Distancia directa [mm] | Jerk RMS [°/s³]
+-----------+------------+--------------------+------------------------+----------------
+simultáneo | 1.78       | 170                | 160                    | 370            
+secuencial | 4.65       | 261                | 176                    | 239            
+Resultados en /home/juan/px100_lab5_resultados/resultados/robot/act08_secuencial
