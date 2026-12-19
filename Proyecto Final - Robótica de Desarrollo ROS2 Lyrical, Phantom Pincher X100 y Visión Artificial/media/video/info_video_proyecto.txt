@@ -1,0 +1,17 @@
+Título:
+
+Rutina de verificación de tuberías PVC - Phantom Pincher X100
+
+Descripción:
+
+Proyecto de verificación y clasificación de pequeños ensambles de tubos PVC con robot Phantom Pincher X100 para la clase de Robótica de la Universidad Nacional de Colombia.
+Haciendo uso de visión de maquina, en el entorno del robot Pincher, controlado por una Raspberry Pi, y con comunicación por servidor (SSH), clasificamos diferentes muestras de tuberías según su estado, y separando las piezas según su clasificación en diferentes contenedores de colores, APROBADO en verde, RECHAZADO en rojo, o REPROCESO en amarillo.
+
+Integrantes (nombre - correo - github): 
+
+- Carlos Daniel Guzmán Sandoval - cguzmansa@unal.edu.co - carlosguzmans
+- Juan Diego Ruiz Trejo - jruiztr@unal.edu.co - jruiztr28
+- Alejandro Jiménez Zabala - ajimenezz@unal.edu.co - alejojimenezz
+- Juan David Molina - jumolinago@unal.edu.co - JMolinaG2024
+
+Canción: december dreamin · morningtime

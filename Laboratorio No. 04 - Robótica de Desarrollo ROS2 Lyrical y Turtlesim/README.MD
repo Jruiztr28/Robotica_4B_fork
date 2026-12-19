@@ -630,7 +630,12 @@ Las capturas se tomaron en Ubuntu 26.04 LTS (WSL2) con ROS 2 Lyrical Luth, ejecu
 
 ## 12. Video explicativo
 
-- **Video (máximo 10 minutos):** [Lab4_JuanRuiz-CarlosGuzman.mp4](https://drive.google.com/file/d/1uM5DMl1i1TfJ_xY4BDDmAcFp-9vMbu0O/view)
+<div align="center">
+<a href="https://youtu.be/221m6utRLi4"><img src="https://img.youtube.com/vi/221m6utRLi4/maxresdefault.jpg" alt="Ver el video en YouTube" width="70%"></a>
+</div>
+
+- **Video (máximo 10 minutos):** [▶ Ver en YouTube: Control de Turtlesim con ROS 2 Lyrical Luth](https://youtu.be/221m6utRLi4)
+- **Copia del video:** [`Lab4_JuanRuiz-CarlosGuzman.mp4`](https://github.com/Jruiztr28/RoboticaLab4/blob/main/video/Lab4_JuanRuiz-CarlosGuzman.mp4) (repositorio RoboticaLab4)
 - **Carpeta de entrega (video + título y descripción):** [Google Drive](https://drive.google.com/drive/folders/17C5Vl1d1RAKGvKmcfVlqnHS9b0FUXAfW?usp=sharing)
 - **Título y descripción:** [`video/Titulo y Descripcion.txt`](video/Titulo%20y%20Descripcion.txt)
 

@@ -158,7 +158,7 @@ Observaciones: si la fuente de 12 V está apagada al lanzar, el controlador del 
 
 ### Actividad 2 - Identificación de motores ✅
 
-Cada articulación se movió +20° desde la postura recta, una a la vez, comparando el robot real con RViz ([`evidencias/robot/Act2.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act2.mp4)).
+Cada articulación se movió +20° desde la postura recta, una a la vez, comparando el robot real con RViz ([▶ YouTube](https://youtu.be/acGOqvONhm8) · copia: [`evidencias/robot/Act2.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act2.mp4)).
 
 | Articulación | ID | Signo en el controlador | Medido [°] | Movimiento del robot real (+20°) | ¿Coincide con RViz? |
 |---|---|---|---|---|---|
@@ -217,7 +217,7 @@ El modelo de RViz (`src/pincher_description/urdf/robot.xacro`) se genera con [`s
 | Muñeca | 60, −60, 30 |
 | Pinza | −30 (abierta), −90 (cerrada), −50 |
 
-**Robot real (16/12/2026).** `articular --demo` se ejecutó con el robot del KIT y RViz abierto, ya con los signos corregidos: las cinco articulaciones recorrieron sus tres posiciones, en el mismo sentido que el modelo, y volvieron a HOME (brazo recto) sin rechazos. Video: [`evidencias/robot/Act4.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act4.mp4). Salida del programa: [`evidencias/robot/act04_individual.txt`](evidencias/robot/act04_individual.txt).
+**Robot real (16/12/2026).** `articular --demo` se ejecutó con el robot del KIT y RViz abierto, ya con los signos corregidos: las cinco articulaciones recorrieron sus tres posiciones, en el mismo sentido que el modelo, y volvieron a HOME (brazo recto) sin rechazos. Video: [▶ YouTube](https://youtu.be/LKD9HwQfXPI) · copia: [`evidencias/robot/Act4.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act4.mp4). Salida del programa: [`evidencias/robot/act04_individual.txt`](evidencias/robot/act04_individual.txt).
 
 La pinza se mueve entre −30° y −90° porque su mecanismo de biela abre al máximo en −15.2° y, pasado ese ángulo, vuelve a cerrar (Actividad 2).
 
@@ -360,7 +360,7 @@ Con estos límites, la configuración 3 de la Actividad 7 (hombro 35°) queda fu
 
 **Simultáneo.** Las cinco articulaciones parten y llegan al mismo tiempo con un perfil quíntico, cuya duración la fija la articulación que más se desplaza (60 °/s de velocidad media máxima). Antes de mover se revisan las cinco configuraciones del enunciado. Con la geometría y los límites provisionales las cinco son seguras: la más exigente es la 4, `[85, −20, 55, 25, 0]`, que deja el TCP a 34 mm de la mesa. Si alguna configuración resulta insegura para el robot asignado, el programa la ajusta (recorte a los límites y retroceso del hombro hasta despejar la mesa) e imprime la justificación.
 
-**Robot real (16/12/2026).** Video de las dos actividades: [`evidencias/robot/Act7y8.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act7y8.mp4). Con los límites medidos en la Actividad 6, la configuración 3 (hombro 35°) quedó fuera de rango y el programa la ejecutó con el hombro en 30°, el límite superior seguro. Las otras cuatro se ejecutaron tal como las pide el enunciado. Posiciones del TCP con la geometría medida (q = 0 es el brazo recto):
+**Robot real (16/12/2026).** Video de las dos actividades: [▶ YouTube](https://youtu.be/rBKX7EC92q0) · copia: [`evidencias/robot/Act7y8.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act7y8.mp4). Con los límites medidos en la Actividad 6, la configuración 3 (hombro 35°) quedó fuera de rango y el programa la ejecutó con el hombro en 30°, el límite superior seguro. Las otras cuatro se ejecutaron tal como las pide el enunciado. Posiciones del TCP con la geometría medida (q = 0 es el brazo recto):
 
 | Configuración | q [°] | TCP x, y, z [mm] |
 |---|---|---|
@@ -621,7 +621,7 @@ poses:
 
 La reproducción une las poses con tramos quínticos y valida antes de empezar que ninguna transición supere la velocidad permitida. Si la supera, pide un tiempo de transición mayor. `--demo` enseña 8 poses, las reproduce con transiciones de 2.5 s y 2.0 s, y luego una vez más, detenida a los 5 s (a los 5 s el robot se queda quieto donde estaba). Con el robot del KIT las transiciones se alargaron (antes 2.0 y 1.4 s) porque los cambios de 110° del codo superaban la velocidad permitida.
 
-**Robot real (16/12/2026).** Video: [`evidencias/robot/Act13y14.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act13y14.mp4). Poses enseñadas ([`resultados/robot/act13_ensenanza/poses_demo.yaml`](resultados/robot/act13_ensenanza/poses_demo.yaml)):
+**Robot real (16/12/2026).** Video: [▶ YouTube](https://youtu.be/yJH6YmqJMk8) · copia: [`evidencias/robot/Act13y14.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act13y14.mp4). Poses enseñadas ([`resultados/robot/act13_ensenanza/poses_demo.yaml`](resultados/robot/act13_ensenanza/poses_demo.yaml)):
 
 | # | Pose | Base | Hombro | Codo | Muñeca | Pinza |
 |---|---|---|---|---|---|---|
@@ -651,7 +651,7 @@ El trazado es **virtual en RViz** (y con marcador si el docente aprueba el sopor
 - **Cinemática inversa.** Cada muestra (cada 33 ms) se resuelve con la cinemática inversa, eligiendo la solución más cercana a la anterior. Si hay un salto de más de 15° o un punto no alcanzable, se rechaza la figura antes de mover.
 - **Visualización.** En RViz el trazo deseado aparece en verde y el recorrido real del TCP en rojo (tópico `/lab5/trazo`).
 
-**Robot real (16/12/2026).** Video: [`evidencias/robot/Act13y14.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act13y14.mp4) (después de la Actividad 13). El error de trazo compara cada punto pedido con la posición del TCP calculada con la posición medida por los servos:
+**Robot real (16/12/2026).** Video: [▶ YouTube](https://youtu.be/yJH6YmqJMk8) · copia: [`evidencias/robot/Act13y14.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act13y14.mp4) (después de la Actividad 13). El error de trazo compara cada punto pedido con la posición del TCP calculada con la posición medida por los servos:
 
 | Figura | Puntos | Duración [s] | Error medio [mm] | Error máximo [mm] |
 |---|---|---|---|---|
@@ -701,7 +701,7 @@ Usa las cinco articulaciones (base de −55° a 90°, hombro de −30° a 20°, 
 
 **Sincronización.** Cada keyframe se ubica como fracción de una sección de la canción, así que basta con cambiar los tiempos de inicio de las secciones para reacomodar toda la coreografía. Se pueden marcar con `ros2 run px100_lab5 marcar_tiempos` (Enter al empezar la canción y espacio en cada cambio de sección), o escribirlos en el YAML, como se hizo aquí con los tiempos del video. Al ejecutar hay una cuenta regresiva y la canción se pone en el instante en que aparece "¡PLAY!"; `desfase` en el YAML corrige un adelanto o atraso.
 
-**Robot real (16/12/2026).** Video: [`evidencias/robot/Act15.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act15.mp4). La coreografía se ejecutó completa y terminó en HOME.
+**Robot real (16/12/2026).** Video: [▶ YouTube](https://youtu.be/WIluJY9uHrU) · copia: [`evidencias/robot/Act15.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act15.mp4). La coreografía se ejecutó completa y terminó en HOME.
 
 ![Coreografía - robot real](resultados/robot/act15_coreografia/act15_coreografia.png)
 
@@ -709,15 +709,15 @@ Usa las cinco articulaciones (base de −55° a 90°, hombro de −30° a 20°, 
 
 ## 16. Videos
 
-Todos los videos comienzan con la introducción oficial de LabSIR.
+Todos los videos comienzan con la introducción oficial de LabSIR y están publicados en YouTube; "copia" enlaza el archivo guardado en el repositorio.
 
 | Video | Enlace |
 |---|---|
-| Identificación de motores (Act. 2) | [`evidencias/robot/Act2.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act2.mp4) |
-| Movimiento individual (Act. 4) | [`evidencias/robot/Act4.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act4.mp4) |
-| Movimiento simultáneo y secuencial (Act. 7 y 8) | [`evidencias/robot/Act7y8.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act7y8.mp4) |
-| Enseñanza de poses y trazado de figuras (Act. 13 y 14) | [`evidencias/robot/Act13y14.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act13y14.mp4) |
-| Coreografía (Act. 15) | [`evidencias/robot/Act15.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act15.mp4) |
+| Identificación de motores (Act. 2) | [▶ YouTube](https://youtu.be/acGOqvONhm8) · copia: [`evidencias/robot/Act2.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act2.mp4) |
+| Movimiento individual (Act. 4) | [▶ YouTube](https://youtu.be/LKD9HwQfXPI) · copia: [`evidencias/robot/Act4.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act4.mp4) |
+| Movimiento simultáneo y secuencial (Act. 7 y 8) | [▶ YouTube](https://youtu.be/rBKX7EC92q0) · copia: [`evidencias/robot/Act7y8.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act7y8.mp4) |
+| Enseñanza de poses y trazado de figuras (Act. 13 y 14) | [▶ YouTube](https://youtu.be/yJH6YmqJMk8) · copia: [`evidencias/robot/Act13y14.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act13y14.mp4) |
+| Coreografía (Act. 15) | [▶ YouTube](https://youtu.be/WIluJY9uHrU) · copia: [`evidencias/robot/Act15.mp4`](https://github.com/Jruiztr28/RoboticaLab5/blob/main/evidencias/robot/Act15.mp4) |
 
 ---
 
